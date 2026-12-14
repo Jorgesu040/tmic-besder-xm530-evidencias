@@ -491,13 +491,13 @@
     },
     {
       "archivo": "figuras/diciembre/fig1-superficie-ataque.png",
-      "bytes": 176313,
-      "sha256": "312ba56abc5f7b94ff02cd74e7b694cd53262671c61d72469fce444b9d4b0943"
+      "bytes": 550007,
+      "sha256": "46e467c641e94ffdf7cce075a045c249a9163cfc3b373bcefd4ed50498810053"
     },
     {
       "archivo": "figuras/diciembre/fig1-superficie-ataque.svg",
-      "bytes": 3710,
-      "sha256": "52dd953ad87a7c6ca58431340018a0772ae469c19aff0251c7ec8db76bd95a34"
+      "bytes": 498383,
+      "sha256": "3c66dfb7a66c04164b5ed18520fc5f7352fbe0984b814a70e363e40c693f2809"
     },
     {
       "archivo": "figuras/diciembre/lab-firmware.png",

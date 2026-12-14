@@ -1290,16 +1290,16 @@
   {
     "archivo": "figuras/diciembre/fig1-superficie-ataque.png",
     "fuente": "fig1-superficie-ataque.png",
-    "sha256_fuente": "312ba56abc5f7b94ff02cd74e7b694cd53262671c61d72469fce444b9d4b0943",
-    "sha256": "312ba56abc5f7b94ff02cd74e7b694cd53262671c61d72469fce444b9d4b0943",
-    "adaptado": false
+    "sha256_fuente": "46e467c641e94ffdf7cce075a045c249a9163cfc3b373bcefd4ed50498810053",
+    "sha256": "46e467c641e94ffdf7cce075a045c249a9163cfc3b373bcefd4ed50498810053",
+    "adaptado": true
   },
   {
     "archivo": "figuras/diciembre/fig1-superficie-ataque.svg",
     "fuente": "fig1-superficie-ataque.svg",
-    "sha256_fuente": "52dd953ad87a7c6ca58431340018a0772ae469c19aff0251c7ec8db76bd95a34",
-    "sha256": "52dd953ad87a7c6ca58431340018a0772ae469c19aff0251c7ec8db76bd95a34",
-    "adaptado": false
+    "sha256_fuente": "3c66dfb7a66c04164b5ed18520fc5f7352fbe0984b814a70e363e40c693f2809",
+    "sha256": "3c66dfb7a66c04164b5ed18520fc5f7352fbe0984b814a70e363e40c693f2809",
+    "adaptado": true
   },
   {
     "archivo": "figuras/diciembre/lab-firmware.png",
