@@ -1,0 +1,70 @@
+VERIFICACIÓN CAPTURA ICSee A/B · 2026-12-12
+Generado: 2026-12-12 03:26:38 UTC
+
+== A · PCAPS ==
+raw  File name: <capturas-locales-no-publicadas>/exito/A/movil.pcap Number of packets: 4188
+app  File name: <capturas-locales-no-publicadas>/exito/A/movil_app.pcap Number of packets: 3436
+cam  File name: <capturas-locales-no-publicadas>/exito/A/camara.pcap Number of packets: 1136
+A raw TCP a .100: 0
+A raw ICMP a .100: 480
+A app (sin ICMP) paquetes a .100: 0
+
+== B · PCAPS ==
+any  File name: <capturas-locales-no-publicadas>/exito/B/movil_any.pcap Number of packets: 22292
+tun  File name: <capturas-locales-no-publicadas>/exito/B/movil_tun.pcap Number of packets: 11288
+cam  File name: <capturas-locales-no-publicadas>/exito/B/camara.pcap Number of packets: 513
+B tun paquetes a .100: 0
+B any paquetes a .100: 0
+B any UDP WireGuard: 10.0.2.15:59112            <-> 192.168.1.64:51820            3736 2.361 kB     6485 1.703 kB    10221 4.065 kB      6,321253000       633,0602
+
+== B · WG.LOG DESCIFRADO ==
+requests=322 responses=312 methods={'GET': 34, 'POST': 288} status={200: 306, 404: 3, 204: 3}
+refs a .100: 0
+   50  caps-eu.jftechws.com
+   41  eu-ams.jftechws.com
+   28  quicktracking-api.jftechws.com
+   20  promotion-en.xmeye.net
+   20  pub-status.secu100.net:7605
+   19  pub-cfg.secu100.net:8186
+   17  new-shadow-server.secu100.net[<ip-redactada>]:8386
+   14  pub-status.secu100.net:7601
+   10  access-pms.secu100.net:6502
+    9  graph.facebook.com
+    8  api.jftechws.com
+    8  boss-api-as.jftechsoft.com
+    7  access-pms.secu100.net[<ip-redactada>]:6502
+    6  ams.jftechws.com
+    6  jfappstore.obs.cn-south-1.myhuaweicloud.com
+
+== CÁMARA · LOGS ==
+A mensajes={'MSG_AGENT_REGISTER_REQ': 5, 'MSG_AGENT_REGISTER_RSP': 5, 'MSG_DEV_REGISTER_REQ': 5, 'MSG_DEV_REGISTER_RSP': 5} ErrorNum={'200': 10}
+B mensajes={'MSG_AGENT_REGISTER_REQ': 5, 'MSG_AGENT_REGISTER_RSP': 5, 'MSG_DEV_REGISTER_REQ': 6, 'MSG_DEV_REGISTER_RSP': 6} ErrorNum={'200': 11}
+
+== KEYLOGS ==
+A camera.keys: 2613 B
+B camera.keys: 5299 B
+B wg.keys: 462721 B
+A móvil: sin keylog (no pasa por mitmproxy)
+B móvil: con wg.keys (WireGuard + mitmproxy)
+A/B cámara: con camera.keys
+
+== LIMPIEZA ==
+tun0 Android: ausente
+LAN .100 desde Android: OK
+blackhole 192.168.137.0/24 tabla 1022: eliminado
+WireGuard: desconectado
+proxy cámara :8080: activo
+cámara: MSG_AGENT_REGISTER_RSP / MSG_DEV_REGISTER_RSP 200; solo usuario admin
+
+== A' · LIVE VIEW (2026-12-12) ==
+movil_live.pcap: 11141 paquetes
+camara_live.pcap: 13958 paquetes
+UDP app <-> 192.168.137.100:52694: 10722 frames / 1.261 kB
+UDP camara <-> 192.168.1.41:54683: 13881 frames / 1.530 kB
+Conclusion: video por LAN directa; cloud solo estado/agente.
+
+== FIRMWARE ==
+ONVIF :8899: XM530_55X20-WG_8M / V5.00.R02.000307E0.10010.343917.S.ONVIF 21.06
+Baseline 2026-11-05: V5.00.R02.000307E0.10010.343917.0000000 (2023-08-29)
+upgrade.secu100.net/latestCacheMulti: 4x 200 [] (sin actualizacion)
+No se descargo ni flasheo firmware.

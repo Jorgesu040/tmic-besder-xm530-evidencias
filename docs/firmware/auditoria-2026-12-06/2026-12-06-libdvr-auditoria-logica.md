@@ -1,0 +1,50 @@
+---
+type: recurso
+sigla: TMIC
+title: "TMIC · Recurso · Auditoría de lógica de libdvr.so (BESDER)"
+kind: repositorio
+location: "LaboratorioCamara/2026-10-31-uart/analisis-superficial/user/lib/libdvr.so"
+temas: [firmware, ingenieria-inversa, autenticacion, debug, credenciales]
+status: pendiente
+updated: 2026-12-06
+sources:
+  - "ELF /usr/lib/libdvr.so, 215315 B, ARM 32-bit, biblioteca dinámica con símbolos exportados, SHA-256 d08f0267d6dbe92146d962d7a1bff7843daa1e1359518d8745ad98694ea0cbef (inventario), cotejado el 2026-12-06"
+  - "Análisis estático con radare2 5.5.0 en WSL (izz, is, af/pdf de los símbolos de credencial); binario no ejecutado"
+  - "02-Asignaturas/tmic/recursos/2026-12-04-inventario-candidatos-firmware.xlsx"
+---
+# TMIC · Recurso · Auditoría de lógica de libdvr.so (BESDER)
+
+**Conclusión principal: libdvr.so genera la contraseña del canal de depuración de forma determinista a partir de una constante fija embebida (`0xa739e76d`) y un alfabeto fijo, no con un secreto aleatorio por dispositivo. Es el mecanismo de credencial de depuración calculada de XiongMai: un secreto predecible, no una contraseña fuerte por unidad. Combinado con el login de root automático por UART ([[02-Asignaturas/tmic/recursos/2026-12-06-arranque-init-auditoria-logica|arranque]]) y el socket Debug de [[02-Asignaturas/tmic/recursos/2026-12-06-isp-debug-clasificacion|debug]], es una exposición de autenticación seria.** Esta librería la enlazan `Sofia`, `dvrHelper` y `debug`.
+
+## Identificación
+
+- TMIC, 2026-12-06: `/usr/lib/libdvr.so`, ELF ARM, biblioteca dinámica con símbolos exportados, 215315 B, SHA-256 `d08f0267…4ea0cbef` (coincide con el inventario). Expone el API `LibXmDvr_*` (sistema, red, debug, criptografía) que usan los binarios de usuario. Fuente: `is`/`izz` de `libdvr.so`. [verificado]
+- TMIC, 2026-12-06: implementa el protocolo "Debug" (cadenas `LIBDVR : @DebugPackMake`, `DebugProc_thrd`, `listenSock`) que el binario `debug` expone por socket; aquí residen las rutinas de credencial `DebugProc_makeBootPasswd`, `LibXmDvr_Debug_setPasswd`, `LibXmDvr_Debug_setDefaultPasswd` y `LibXmDvr_System_getDeviceSecret`. Fuente: símbolos de `libdvr.so`. [verificado]
+
+## Contraseña de depuración determinista (`DebugProc_makeBootPasswd`, 0x1a178)
+
+- TMIC, 2026-12-06: la función parte de una constante de 32 bits embebida `0xa739e76d` (literal en 0x1a3b8) que combina con un valor de entrada mediante `eor`/`and`/`orr` (operaciones bit a bit), sin leer `/dev/urandom` en este camino. Fuente: `DebugProc_makeBootPasswd` 0x1a1b4-0x1a34c. [verificado]
+- TMIC, 2026-12-06: construye la cadena de contraseña con `sprintf` y el formato fijo `"%08X%s%08X%08x"`, intercalando un alfabeto de caracteres especiales fijo escrito byte a byte en pila: `! & + - * | ^` (0x21,0x26,0x2b,0x2d,0x2a,0x7c,0x5e). El resultado es, por tanto, función determinista de la constante embebida y del valor de entrada, no un secreto aleatorio. Fuente: `DebugProc_makeBootPasswd` 0x1a244-0x1a374. [verificado]
+- TMIC, 2026-12-06: tras generarla, la registra con `DebugProc_insert` (0x1a388/0x1a39c), es decir la da de alta como credencial válida del canal de depuración. Fuente: `DebugProc_makeBootPasswd`. [verificado]
+- TMIC, 2026-12-06: `LibXmDvr_Debug_setDefaultPasswd` (0x1a3cc) abre un fichero en modo escritura y escribe con `fprintf` una contraseña por defecto; `LibXmDvr_System_getDeviceSecret` (0xdc74) deriva un "secreto de dispositivo" en un buffer de hasta 0x400 bytes. El origen exacto del valor de entrada (fecha, MAC, serie) y la ruta del fichero quedan por trazar en los llamadores. Fuente: `libdvr.so`. [pendiente]
+- TMIC, 2026-12-06: `LibXmDvr_Debug_setPasswd` (0x1a65c) es en realidad la rutina de **verificación** del canal de depuración, no solo de ajuste: parsea un valor con `strtoul(...,16)` (hexadecimal), calcula la contraseña esperada con `DebugProc_makeBootPasswd` (llamadas en 0x1a8ec y 0x1a95c) y la compara con `strcmp` (0x1a968) contra la cadena suministrada; la igualdad decide la aceptación. Es el patrón challenge-response de XiongMai: el canal Debug SÍ autentica, pero el secreto comparado es la contraseña determinista calculada, no un secreto aleatorio. Fuente: `LibXmDvr_Debug_setPasswd` 0x1a940-0x1a970. [verificado]
+- TMIC, 2026-12-06: trazado el origen de la "semilla"/reto que consume `makeBootPasswd`. La firma es `makeBootPasswd(ctx, len, seed, buf)`: dentro, carga la constante `0xa739e76d` y hace `eor r4, r4, seed` (el tercer argumento se **XOR-mezcla** con la constante), con una comprobación `cmp len, 8` y un `sprintf` del formato fijo. En la rama de verificación (0x1a940-0x1a95c) ese tercer argumento es `strtoul(cadena_del_cliente, 16)`, es decir **la semilla la aporta el propio cliente**, no es un nonce generado por el dispositivo. Por tanto no es un challenge-response con reto del servidor: como la semilla es controlada por el cliente y la constante está embebida, la respuesta correcta es **calculable offline** sin capturar nada en vivo (patrón de credencial de depuración predecible/maestra). Lo único específico del dispositivo son los argumentos de contexto (`ctx`/`len`) que pasa el manejador Debug, típicamente de baja entropía (serie/fecha). Fuente: `DebugProc_makeBootPasswd` 0x1a1b4-0x1a1e8 y `LibXmDvr_Debug_setPasswd` 0x1a940-0x1a95c. [verificado]
+
+## Hallazgos de lógica
+
+- TMIC, 2026-12-06: la autenticación del canal de depuración se apoya en una contraseña calculada de forma determinista con una constante embebida pública en el binario (`0xa739e76d`) y un alfabeto fijo; al no ser un secreto aleatorio por dispositivo, es predecible por quien tenga el binario y conozca el valor de entrada. Es el patrón de "contraseña de depuración maestra" de XiongMai. Fuente: `DebugProc_makeBootPasswd`. [verificado]
+- TMIC, 2026-12-06: el canal Debug no es anónimo —exige pasar la verificación `makeBootPasswd`+`strcmp` antes de aceptar—, pero como el valor comparado se deriva determinísticamente de un reto hexadecimal y la constante embebida, equivale a una autenticación por credencial predecible (backdoor de depuración), no a una contraseña fuerte. El valor de reto concreto (fecha/serie) y su exposición en red quedan por confirmar dinámicamente. Fuente: `LibXmDvr_Debug_setPasswd`, `DebugProc_makeBootPasswd`. [verificado]
+- TMIC, 2026-12-06: el riesgo se compone con otros hallazgos del firmware: root automático sin contraseña por UART ([[02-Asignaturas/tmic/recursos/2026-12-06-arranque-init-auditoria-logica|arranque]]) y el socket Debug de `libdvr` expuesto por el binario `debug` ([[02-Asignaturas/tmic/recursos/2026-12-06-isp-debug-clasificacion|isp/debug]]); juntos amplían la superficie de acceso administrativo. Fuente: correlación entre fichas. [verificado]
+- TMIC, 2026-12-06: no se reconstruye ni se deriva la contraseña concreta (fuera de alcance: solo estructura y evidencia, no exploit). La reproducción del valor requeriría el valor de entrada del dispositivo y queda deliberadamente sin hacer. Fuente: decisión de alcance del objetivo. [verificado]
+
+## Otros hallazgos (entorno U-Boot y VPN)
+
+- TMIC, 2026-12-06: `libdvr.so` incluye el gestor del **entorno de arranque de U-Boot** (`src/misc/env.c`: `env_init`, `setbenv`, `do_setenv`, `do_saveenv`, `crc32.constprop.1`; entorno en `/dev/mtd0` con copia de respaldo). La integridad del bloque es **CRC32 sin firma**; al escribir se recalcula, por lo que es integridad-sin-autenticidad (detalle en [[02-Asignaturas/tmic/recursos/2026-12-06-armbenv-auditoria-logica|armbenv]]). Fuente: símbolos y cadenas de `libdvr.so`. [verificado]
+- TMIC, 2026-12-06: `libdvr.so` lleva embebida una **plantilla de configuración de cliente OpenVPN** (`client / dev tun / proto udp / remote %s 1194 / ... / ca /etc/openvpn/ca.crt / cert /etc/openvpn/client6.crt / key /etc/openvpn/client6.key / tls-auth /etc/openvpn/ta.key 1 / auth-user-pass /etc/openvpn/pass.txt / auth SHA1 / cipher AES-256-CBC`) y un API completo para gestionarla: `WriteVpnConfig` (0x17e10), `NetGetOpenVPNConfig` (0x180a0), `NetSetOpenVPNConfig` (0x18270), `OpenVPNGetIP` (0x17f3c). Es una capacidad de túnel VPN **configurable por el administrador** (el remoto `%s:1194` se fija vía `NetSetOpenVPNConfig`, operación NetIP sujeta a la puerta de autorización de [[02-Asignaturas/tmic/recursos/2026-12-06-sofia-upgrader-auditoria-logica|Sofia]]). Fuente: símbolos de `libdvr.so`, `izz` 0x2688f. [verificado]
+- TMIC, 2026-12-06: valoración del VPN: el túnel en sí está **correctamente autenticado** (TLS con `ca`/`cert`/`key` + `tls-auth` y `auth-user-pass`), con `cipher AES-256-CBC` (robusto) y `auth SHA1` (HMAC anticuado pero no roto para este uso). El punto a vigilar es `auth-user-pass /etc/openvpn/pass.txt`: credenciales de VPN **en claro en disco** si el VPN se configura, legibles dado el root trivial por UART ([[02-Asignaturas/tmic/recursos/2026-12-06-arranque-init-auditoria-logica|arranque]]). No es una debilidad del protocolo sino de credenciales en reposo, y solo aplica si el usuario activa el VPN. Los ficheros `/etc/openvpn/*` **no están en las particiones extraídas** (no hay claves compartidas de fábrica que afirmar con lo disponible). Fuente: plantilla OpenVPN, correlación. [verificado]
+
+## Cobertura y limitaciones
+
+- TMIC, 2026-12-06: análisis dirigido a la superficie de credenciales/debug por símbolos (la librería exporta nombres); no se recorrió función por función todo el API `LibXmDvr_*`. La alcanzabilidad por red del canal Debug y el valor de entrada de la contraseña requieren seguir los llamadores en `Sofia`/`debug` y observación dinámica. No se ejecutó el binario. Fuente: `libdvr.so`. [pendiente]
+
+Antecedentes: [[02-Asignaturas/tmic/recursos/2026-12-06-arranque-init-auditoria-logica|Arranque]] · [[02-Asignaturas/tmic/recursos/2026-12-06-sofia-upgrader-auditoria-logica|Sofia]] · [[02-Asignaturas/tmic/recursos/2026-12-06-isp-debug-clasificacion|isp/debug]] · [[02-Asignaturas/tmic/recursos/2026-12-06-dvrhelper-auditoria-logica|dvrHelper]] · [[02-Asignaturas/tmic/recursos/2026-12-04-dosier-candidatos-firmware|Dosier]].

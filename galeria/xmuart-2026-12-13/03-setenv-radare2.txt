@@ -1,0 +1,29 @@
+RADARE2 / ARM 32-bit little-endian / lectura offline
+Archivo: boot.bin / base 0x08000000
+Extraccion: 2026-12-13. Comentarios y nombres str.* anadidos al analisis.
+
+0x0800a934      0500a0e1       mov r0, r5                              ; r5 es el nombre de variable: argv[1]
+0x0800a938      b0119fe5       ldr r1, str.xmauto                      ; [0x800aaf0:4]=0x801f21f str.xmauto
+0x0800a93c      663500eb       bl 0x8017edc
+0x0800a940      000050e3       cmp r0, 0
+0x0800a944      0500001a       bne 0x800a960
+0x0800a948      080094e5       ldr r0, [r4, 8]                         ; argv[2]: argumento adicional exigido
+0x0800a94c      a0119fe5       ldr r1, str.nfsc                        ; [0x800aaf4:4]=0x802227c str.nfsc
+0x0800a950      613500eb       bl 0x8017edc                            ; compara con la cadena nfsc
+0x0800a954      000050e3       cmp r0, 0
+0x0800a958      0600000a       beq 0x800a978                           ; coincidencia: pasa a tomar argv[3]
+0x0800a95c      5f0000ea       b 0x800aae0                             ; fallo: salida sin aplicar el cambio
+0x0800a960      0500a0e1       mov r0, r5                              ; caso xmuart: vuelve a la misma comprobacion
+0x0800a964      8c119fe5       ldr r1, str.xmuart                      ; [0x800aaf8:4]=0x801f218 str.xmuart
+0x0800a968      5b3500eb       bl 0x8017edc
+0x0800a96c      000050e3       cmp r0, 0
+0x0800a970      f4ffff0a       beq 0x800a948
+0x0800a974      1b0000ea       b 0x800a9e8
+0x0800a978      030058e3       cmp r8, 3                               ; 3
+0x0800a97c      230000da       ble 0x800aa10
+0x0800a980      0c3094e5       ldr r3, [r4, 0xc]                       ; argv[3]: valor que se quiere asignar
+0x0800a984      000053e3       cmp r3, 0
+0x0800a988      2000000a       beq 0x800aa10
+0x0800a98c      1c308de5       str r3, [sp, 0x1c]
+0x0800a990      14308de2       add r3, sp, 0x14
+0x0800a994      04308de5       str r3, [sp, 4]

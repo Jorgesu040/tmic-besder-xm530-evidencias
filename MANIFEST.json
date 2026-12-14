@@ -1,5 +1,48 @@
 {
   "preparado": "2026-11-09",
+  "actualizado": "2026-12-14",
+  "divulgacion_responsable": {
+    "hallazgos_retenidos": [
+      "VUL-01",
+      "VUL-02",
+      "VUL-03",
+      "VUL-04",
+      "VUL-10"
+    ],
+    "estado": "privado hasta divulgación responsable al fabricante"
+  },
+  "artefactos_no_redistribuidos": [
+    {
+      "nombre": "flash-original-8MiB.bin",
+      "descripcion": "Volcado completo SPI NOR GD25Q64 (V5.00.R02.000307E0)",
+      "bytes": 8388608,
+      "crc32": "b1c224eb",
+      "sha256": "4f48c7c63ba24bf346bc80a9c123f729c98f2360945da2cea35c487140367290"
+    },
+    {
+      "nombre": "/usr/bin/Sofia",
+      "descripcion": "Binario principal del firmware (ELF32 ARM EABI5 dinámico)",
+      "bytes": 5109712,
+      "sha256": "e3422c68a749352c15d93d8d619e9033224f6993eeff16b0ee6ed87dc6858d74"
+    },
+    {
+      "nombre": "/usr/lib/libdvr.so",
+      "descripcion": "Biblioteca compartida del firmware (ELF32 ARM)",
+      "bytes": 215315,
+      "sha256": "d08f0267d6dbe92146d962d7a1bff7843daa1e1359518d8745ad98694ea0cbef"
+    },
+    {
+      "nombre": "com.xm.csee (APKM)",
+      "descripcion": "Aplicación Android iCSee 7.9.8_G (versionCode 79830, base.apk 88368129 B)",
+      "sha256": "b84730f875acdfb3c0bd8e5c85ae7b79fd169bbe1c462444b415a365d21197a0"
+    },
+    {
+      "nombre": "XMEye_base.apk",
+      "descripcion": "Aplicación Android XMEye 1.6.6.5 (versionCode 16650, > 50 MB)",
+      "bytes": 64273612,
+      "sha256": "82eb68c40fbc507cf7843c789aa108828bbc57f38d32629a3d9f21cb0769ada9"
+    }
+  ],
   "archivos": [
     {
       "archivo": ".gitattributes",
@@ -22,6 +65,61 @@
       "sha256": "74b207fa7405b0a179134a7eb599c81f48ec98c6227ea7505d64ec37a95529ef"
     },
     {
+      "archivo": "capturas/icsee-sesiones/final_04_live.png",
+      "bytes": 268528,
+      "sha256": "41cd7648936a0627f7e8d0f4fdb70c9c03bbd85b1c38d5311c21f69d6632c4e8"
+    },
+    {
+      "archivo": "capturas/icsee-sesiones/final_45_live.png",
+      "bytes": 254014,
+      "sha256": "b308b48e491b0a09b920953277c8528d6a7da0b891a03f157f8355185086ddc6"
+    },
+    {
+      "archivo": "capturas/icsee-sesiones/final_73_cloud_loaded.png",
+      "bytes": 38106,
+      "sha256": "aa7286446cb911eecb59545611ee6f31f38f8a0cc70e000e2f4ff5803818842a"
+    },
+    {
+      "archivo": "capturas/icsee-sesiones/final_A_09_add.png",
+      "bytes": 300251,
+      "sha256": "46c843e4b12704fb9d8b77766052437e0976ff8dbeaabe440ee271c1de6b19ae"
+    },
+    {
+      "archivo": "capturas/icsee-sesiones/final_A_10_add_device.png",
+      "bytes": 367318,
+      "sha256": "0f6e476a4bc565d712de8ab907ac8270951f309a33b37f46ad6c6d0ee5a63a87"
+    },
+    {
+      "archivo": "capturas/icsee-sesiones/final_A_12_nearby.png",
+      "bytes": 52145,
+      "sha256": "537b76e8ee0b36e0dc624e7ed09f55b2c3ccc2245c4cc36ec4892d455f88b6cc"
+    },
+    {
+      "archivo": "capturas/icsee-sesiones/final_A_15_live.png",
+      "bytes": 253139,
+      "sha256": "8d9b19cbe50fbd38e9da839be878739c3bebcd4343d1b118cf194f8961d4a29d"
+    },
+    {
+      "archivo": "capturas/icsee-sesiones/final_A_18_light.png",
+      "bytes": 258097,
+      "sha256": "bcb32951bb1a07c8de438645453066c471905877688fbfa89e56e1309228996e"
+    },
+    {
+      "archivo": "capturas/icsee-sesiones/final_A_20_ai.png",
+      "bytes": 356043,
+      "sha256": "c82eb104849d32303898224b0650a748978a1f7233d909ffc01ea3587a1194dd"
+    },
+    {
+      "archivo": "capturas/icsee-sesiones/final_A_21_snapshot.png",
+      "bytes": 299378,
+      "sha256": "b9b0cb404306c6fa44ace609cd5f85ca6aea6dd2699e664cefbd3de0cac7fabc"
+    },
+    {
+      "archivo": "capturas/icsee-sesiones/final_A_22_record.png",
+      "bytes": 259732,
+      "sha256": "864d5cec738915495f4bb8fa85e67de8c928dece5357f63a367bd5e2fba6b8db"
+    },
+    {
       "archivo": "capturas/Interaccion_camara_interfaz-saneado.pcapng",
       "bytes": 184768,
       "sha256": "c76e566c146f99058a73f19980c03a8a742369d13d261cec19c17d1cd3c58577"
@@ -37,6 +135,71 @@
       "sha256": "3efa018b6f3d8d5b39a39687a738dd3a22dddb20076ebc385ebc7799f3cbeb1a"
     },
     {
+      "archivo": "capturas/shodan-agregados/fw-sin-resultados.png",
+      "bytes": 38546,
+      "sha256": "bafce85c03c62fb858e59cfc0973700a0a33ebb99e6adacb2388d2e4519f5560"
+    },
+    {
+      "archivo": "capturas/shodan-agregados/h264-consulta.png",
+      "bytes": 22717,
+      "sha256": "8274203d4def3784c0f1977fb0b28fb004dc81f11c1f70af054d435c1bff6d61"
+    },
+    {
+      "archivo": "capturas/shodan-agregados/h264-totales.png",
+      "bytes": 105504,
+      "sha256": "289206617bfaa5cfc5631f822c5c672838156e81a0cc2b7c6a1cf243ceb475bf"
+    },
+    {
+      "archivo": "capturas/shodan-agregados/hsoap-consulta.png",
+      "bytes": 21900,
+      "sha256": "d33a177e407aa3092eb681e0207e3c823a7e3401087ed131c4e7c995847f7547"
+    },
+    {
+      "archivo": "capturas/shodan-agregados/hsoap-totales.png",
+      "bytes": 92208,
+      "sha256": "b564dc5dede750c1b295a0500d97ea9dfe9f5cd91099736f036d3fa1d687f6e7"
+    },
+    {
+      "archivo": "capturas/shodan-agregados/model-sin-resultados.png",
+      "bytes": 42278,
+      "sha256": "150260acfff37f5dfbf0f146ad58e56819d11ea7a0c0cf45ffb4512d5aea4de3"
+    },
+    {
+      "archivo": "capturas/shodan-agregados/nets-consulta.png",
+      "bytes": 23847,
+      "sha256": "6b260a1ce9d0f611c6bf3976b9bbe008aecc93ae18b1899b1896efb21624a4ac"
+    },
+    {
+      "archivo": "capturas/shodan-agregados/nets-totales.png",
+      "bytes": 89964,
+      "sha256": "38feef12af6a629364071cf5432f779cecd2b2014fbebf74db086e6fcfabd267"
+    },
+    {
+      "archivo": "capturas/shodan-agregados/netsurveillance-title-port80-2026-12-14.jpg",
+      "bytes": 16638,
+      "sha256": "bc287f9aaf0b67d56c79cb8cbd9db906c9c5b06d242a93702af9d1684866607b"
+    },
+    {
+      "archivo": "capturas/shodan-agregados/netsurveillance-title-totales-2026-12-14.png",
+      "bytes": 107920,
+      "sha256": "bc5858322ded55d73f86239b42ecc34c205f3a4e425a0486e9036bfc1c361d6c"
+    },
+    {
+      "archivo": "capturas/shodan-agregados/shodan-consultas-2026-12-13.png",
+      "bytes": 326372,
+      "sha256": "e8d496902f697aa627f1ca2cb4d42c3290d6adc91000a0905583663b75b12ed9"
+    },
+    {
+      "archivo": "datos/2026-12-04-inventario-candidatos-firmware.csv",
+      "bytes": 106564,
+      "sha256": "b128ce5b8df149c1c0eda48dd66bcfcb2cf9ac490f780955c8bb976329e286ef"
+    },
+    {
+      "archivo": "datos/2026-12-04-inventario-candidatos-firmware.xlsx",
+      "bytes": 180983,
+      "sha256": "c6ec168e536590c8b286f0d9e19d53f60cf13780458004d565add576fe58926e"
+    },
+    {
       "archivo": "datos/capturas-originales-locales.json",
       "bytes": 721,
       "sha256": "337b44808242e2fb47e42fe8d3d9e187720ac40074c850e37e6e08550c89b0f4"
@@ -45,6 +208,46 @@
       "archivo": "datos/figuras.json",
       "bytes": 1802,
       "sha256": "8ff853e613d7fb47d0087e3143c19cf87121e1a2326b94aebef2f5144137344d"
+    },
+    {
+      "archivo": "datos/icsee-sesiones/campana-icsee-analisis.md",
+      "bytes": 32229,
+      "sha256": "7a8ea7fd54b52e1812699932ce5bb2e9b7f409f5338c1fcae0503e57eecf3bad"
+    },
+    {
+      "archivo": "datos/icsee-sesiones/ensayos-previos-readme.md",
+      "bytes": 8133,
+      "sha256": "665d9733ad260f8129cf70217b3ad7c7c053d1376d498790617fcfd62be3a150"
+    },
+    {
+      "archivo": "datos/icsee-sesiones/sesion-local-final-network-summary.txt",
+      "bytes": 4199,
+      "sha256": "26b19d629d94c074e426f0abbb44ce868a138dfa4e80066c7c27aa74340bf595"
+    },
+    {
+      "archivo": "datos/icsee-sesiones/sesion-local-final-readme.md",
+      "bytes": 3386,
+      "sha256": "ed460a73cad727a4c66ef8b4dc4c90a7c9dc9271d5dfe8a8c4fb9c239bd0c7b1"
+    },
+    {
+      "archivo": "datos/icsee-sesiones/sesion-local-previa-timeline.md",
+      "bytes": 2355,
+      "sha256": "8965d50228a54b63657c5dccdf9cbc84d031f492d8eb4ef8969c2f255d52bf91"
+    },
+    {
+      "archivo": "datos/icsee-sesiones/sesion-remota-network-summary.txt",
+      "bytes": 2954,
+      "sha256": "24316666bfb262e3e7c855cb78d29de0eda85ebad84be16d682f9a96e14aefb2"
+    },
+    {
+      "archivo": "datos/icsee-sesiones/sesion-remota-readme.md",
+      "bytes": 5059,
+      "sha256": "31fa4e24898175f0b2a1f397544be72f1ce30ac36ed07d99cdf0f4db8790f066"
+    },
+    {
+      "archivo": "datos/icsee-sesiones/verificacion-sesiones.txt",
+      "bytes": 3023,
+      "sha256": "6afd7552de2d8c85359eed7829ef6e74655b94585e44ae173af4d881fa0be64f"
     },
     {
       "archivo": "datos/inventario-particiones.json",
@@ -57,9 +260,129 @@
       "sha256": "f5e1d46627bfe7e80dbe74da3a58637f98b0c41b3f1a9504190b2c2812001c09"
     },
     {
+      "archivo": "datos/sofia-program-headers.txt",
+      "bytes": 1229,
+      "sha256": "11c6fedfba80fecf183abef90d2b425bbd1bf569710884988c00a880a27f8b2a"
+    },
+    {
       "archivo": "docs/adquisicion.md",
       "bytes": 821,
       "sha256": "0c55ef0e5f7ba65c6547d37c950d806cc073e0bb5dfb5f90470378a27ba6aba0"
+    },
+    {
+      "archivo": "docs/firmware/2026-12-04-dosier-candidatos-firmware.md",
+      "bytes": 11038,
+      "sha256": "42983d7abd9bd80bae1624a0641cd5e86db0df72545ec036be36b75a49439068"
+    },
+    {
+      "archivo": "docs/firmware/2026-12-10-triage-binarios-xm530.md",
+      "bytes": 6843,
+      "sha256": "530a5d84aac2f64ee40eadf84b0c87723ae8488486b16ac4e9c23fb705037d41"
+    },
+    {
+      "archivo": "docs/firmware/2026-12-11-auditoria-upgrade-xm530.md",
+      "bytes": 14033,
+      "sha256": "5e653c09fb6010ca101fc7a84d8f7afc2d52766c7fb9d3b119547720e089d27a"
+    },
+    {
+      "archivo": "docs/firmware/2026-12-11-logs-camara-xm530.md",
+      "bytes": 7515,
+      "sha256": "e092d875cfae4c6f9c31ff7f8206a76e7861586cf9cb303d872d881de25e97ee"
+    },
+    {
+      "archivo": "docs/firmware/2026-12-13-xmuart-uboot-y-consola.md",
+      "bytes": 10938,
+      "sha256": "1e39f2b8eaf4707d7c97fedee452eb041b71d5b24876dffd658e8b825076bfd3"
+    },
+    {
+      "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-armbenv-auditoria-logica.md",
+      "bytes": 7361,
+      "sha256": "191243482b7dc7ec23abcba799768d279def89e49b0795a3f556886e5dbe010c"
+    },
+    {
+      "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-arranque-init-auditoria-logica.md",
+      "bytes": 4797,
+      "sha256": "f870cf67a07310d59b240bf5049f72f858cde81ca25fdf478a17207c8e291a60"
+    },
+    {
+      "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-cloud-canal-trust-auditoria.md",
+      "bytes": 14065,
+      "sha256": "bea469fbc6b68ed3490f45f795214604df637ab22aaac04f71f1b84592c0e28f"
+    },
+    {
+      "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-config-fabrica-postura-seguridad.md",
+      "bytes": 4310,
+      "sha256": "c499684fbca86f91dc3001bd897f5d7539aaf400097981a90482b7a9af36f3b6"
+    },
+    {
+      "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-config-runtime-mtd5-auditoria.md",
+      "bytes": 4764,
+      "sha256": "22e3ed555181bbcf4f0b8a985abcbd5b29997e34b50bf6499c8b057902ac6a00"
+    },
+    {
+      "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-drivers-kernel-triage.md",
+      "bytes": 3701,
+      "sha256": "7934900c115654d5e2d53434ce7c9436362d7f2701e8eda5983e6d12c53960d0"
+    },
+    {
+      "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-dvrhelper-auditoria-logica.md",
+      "bytes": 5888,
+      "sha256": "fe0859bb6a393f87dfae6563d02d528ff1f9b4f11afbf55cc29c0f45ee520bfd"
+    },
+    {
+      "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-isp-debug-clasificacion.md",
+      "bytes": 4557,
+      "sha256": "9b127a9717995282852dc585ddba4e925abf9c55ba297cc7e7801b885671ca45"
+    },
+    {
+      "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-libdvr-auditoria-logica.md",
+      "bytes": 10157,
+      "sha256": "07ae034e03c2f03a293fbcd0080445f530d4e7bc1d7dd9df7bf63bc4d480109f"
+    },
+    {
+      "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-libxmcrypto-auditoria-logica.md",
+      "bytes": 6403,
+      "sha256": "7099dd3e936daec98fb6f0e4059791e77120af5ab95090f64e4b08cce77fa5a3"
+    },
+    {
+      "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-mmz-kernel-auditoria-logica.md",
+      "bytes": 7148,
+      "sha256": "50bbb0dac9ed09e43ddf80a3afb3ffa0954b12c612cf93dc8625fc128aa80dc8"
+    },
+    {
+      "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-netiptelnet-command-exec-sofia.md",
+      "bytes": 11694,
+      "sha256": "1191fe663265be8fb9b1bfa6d5e74e2336ef30a811eebd0c7583638b418250e7"
+    },
+    {
+      "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-revision-independiente-firmware.md",
+      "bytes": 29677,
+      "sha256": "b5ac7068f970a5052bbabbfb895b2aed6b320de3dc8ffc92188cc2cadbe5d8ec"
+    },
+    {
+      "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-sintesis-auditoria-firmware.md",
+      "bytes": 12442,
+      "sha256": "f8080aaa134294106808a878a8164b36b2905bf0fda70bf0048a08c88e526270"
+    },
+    {
+      "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-sofia-upgrader-auditoria-logica.md",
+      "bytes": 15980,
+      "sha256": "ebb2ae0a5335ceeed6c1a1dcc2427dfce0c0f24b0aa69e52493db04acb78189e"
+    },
+    {
+      "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-tablero-revision-firmware.md",
+      "bytes": 2018,
+      "sha256": "cec2d6a40dd2231a2b7a0193ed6a48e1c9feea2c3bb85a2bc258d770c065e64f"
+    },
+    {
+      "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-upgrader-auditoria-logica.md",
+      "bytes": 22307,
+      "sha256": "5fa6ad29f7cdbf93293bfce9adef0bd0209475cfd4d64fc1e2d22a9643c201a4"
+    },
+    {
+      "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-web-ui-ocx-auditoria.md",
+      "bytes": 5074,
+      "sha256": "9098b3839fcb244b313f232503df1fa5aa957274922d05d9546a3976fa0ff4de"
     },
     {
       "archivo": "docs/material-pendiente.md",
@@ -67,14 +390,124 @@
       "sha256": "8976bdbe40d61c06ea51e323f0dfba3180280205ce30e790556e1171ffcb1433"
     },
     {
+      "archivo": "docs/movil/2026-12-11-arquitectura-mitm-xm530.md",
+      "bytes": 12813,
+      "sha256": "643603b289d9d4664123ab9357bb304ef67312c48973f1fd51b8e9aebfb1c295"
+    },
+    {
+      "archivo": "docs/movil/2026-12-11-camara-internet-tls-xm530.md",
+      "bytes": 8822,
+      "sha256": "68b8b4bef4c60a2cb24b43ef535714fe5aa7ae85860481f9314ec6d4e6fc8b2b"
+    },
+    {
+      "archivo": "docs/movil/2026-12-11-nube-app-xmeye-xm530.md",
+      "bytes": 16647,
+      "sha256": "eadf65d08e0f070e8fa29ba15ad54607e34190fcce0f697199cd0f30456431f0"
+    },
+    {
+      "archivo": "docs/movil/2026-12-11-nube-dss-plano-xm530.md",
+      "bytes": 7239,
+      "sha256": "0dc78a95cf1ac352fc84c9867d1b3a22fab6c22e2c581beaa4089376867989a3"
+    },
+    {
+      "archivo": "docs/movil/2026-12-12-captura-icsee-a-b.md",
+      "bytes": 12023,
+      "sha256": "ceb96bf06382861b82551b5234a188bcd592f60b5a1f015e0d286223ac14d63e"
+    },
+    {
+      "archivo": "docs/movil/2026-12-12-icsee-vs-xmeye.md",
+      "bytes": 31585,
+      "sha256": "5fca8e7ab4c3059291ed2b1485abf729a7bbc57219f5d541ed9fb8db204b40b0"
+    },
+    {
+      "archivo": "docs/movil/2026-12-12-mitm-reverse-http-xm530.md",
+      "bytes": 3283,
+      "sha256": "4fd707bfe54e773f825d22eac778e6dc8f3b0c66e042ab49032da8076c09e19d"
+    },
+    {
+      "archivo": "docs/movil/2026-12-12-montaje-passthrough-kali-xm530.md",
+      "bytes": 4156,
+      "sha256": "aa1d67dd2ec0539fd233683b41e61c0c7ddf72870488e7cbb82adbdee49e5ce5"
+    },
+    {
       "archivo": "docs/red.md",
       "bytes": 961,
       "sha256": "08b070917fa79c6cb4cb6bb3032c517220d2d8e89321e85da3a447cbaec3f066"
     },
     {
+      "archivo": "docs/shodan/2026-12-11-exposicion-shodan-xm530.md",
+      "bytes": 8424,
+      "sha256": "bc59d979b480987cd91e940a253b09777bf440f6d57b1e309ec75bdeb385a06e"
+    },
+    {
+      "archivo": "docs/shodan/2026-12-11-shodan-queries-xm530.md",
+      "bytes": 16546,
+      "sha256": "4129bfe0e62dd5c89d29c33169f2585530e21abe4b8fc666ee0559ebfb5a0a80"
+    },
+    {
       "archivo": "docs/uart-root.md",
       "bytes": 1206,
       "sha256": "0e1615d69cf7675877f750e224ccedaa0a20b8d9222986103771b4b9a9312e4a"
+    },
+    {
+      "archivo": "figuras/diciembre/30-icsee-video-local.png",
+      "bytes": 200806,
+      "sha256": "135b762ede39e1cccea4490ed3247e0858e2ed6de63c4daf767f27767e567f4d"
+    },
+    {
+      "archivo": "figuras/diciembre/30-icsee-video-local.svg",
+      "bytes": 223348,
+      "sha256": "1e0502b31b3909333e7e0501d67c8e55992ac47aa14212f8717ae8863c3d7bb6"
+    },
+    {
+      "archivo": "figuras/diciembre/31-icsee-pad-ptz.png",
+      "bytes": 229317,
+      "sha256": "6f23f8d573b77a9a9144ef0648b1e313a4fa3f14b6b82ad3e09015b41ca03e7a"
+    },
+    {
+      "archivo": "figuras/diciembre/31-icsee-pad-ptz.svg",
+      "bytes": 261561,
+      "sha256": "2b501be0d3214aba6664ae84dfab7c231f5aa7147036ff5d0a6fa5e51e09e6fc"
+    },
+    {
+      "archivo": "figuras/diciembre/32-icsee-wireguard-carga99.png",
+      "bytes": 308815,
+      "sha256": "01804417221196bbaa17ec22dd0034b3b721ee7d7b4e7149046de0e90b20c7e8"
+    },
+    {
+      "archivo": "figuras/diciembre/32-icsee-wireguard-carga99.svg",
+      "bytes": 361885,
+      "sha256": "07a162746253842306319a50535a13aaee0c92c2eec2c42441ba5557d55a293b"
+    },
+    {
+      "archivo": "figuras/diciembre/90-icsee-logutils-funsdk-log.png",
+      "bytes": 184333,
+      "sha256": "24a82498e3859fe617852a436844027d49ddc1654a115ce5428e0e9d577dacac"
+    },
+    {
+      "archivo": "figuras/diciembre/90-icsee-logutils-funsdk-log.svg",
+      "bytes": 186790,
+      "sha256": "0bbe7467239cc3a8b0e35663cdafd1a0607a4fdbe72cb2f63fa685c5c3fc4e1b"
+    },
+    {
+      "archivo": "figuras/diciembre/fig1-superficie-ataque.png",
+      "bytes": 176313,
+      "sha256": "312ba56abc5f7b94ff02cd74e7b694cd53262671c61d72469fce444b9d4b0943"
+    },
+    {
+      "archivo": "figuras/diciembre/fig1-superficie-ataque.svg",
+      "bytes": 3710,
+      "sha256": "52dd953ad87a7c6ca58431340018a0772ae469c19aff0251c7ec8db76bd95a34"
+    },
+    {
+      "archivo": "figuras/diciembre/lab-firmware.png",
+      "bytes": 1204094,
+      "sha256": "796b849c7d3e9e232ca40bef56aa56924d3077d0e39a694ac2b74641fa59d719"
+    },
+    {
+      "archivo": "figuras/diciembre/lab-moviles.png",
+      "bytes": 714964,
+      "sha256": "0d9b6f43bfacf3486968323e52f95ce33f1ece824bdddb29b63e8a8e4edd7beb"
     },
     {
       "archivo": "figuras/figura-01.png",
@@ -577,6 +1010,146 @@
       "sha256": "7717024b21f10df62fade1d183be1c846e98d75ff71c90ae941c4766234ee790"
     },
     {
+      "archivo": "galeria/xmuart-2026-12-13/01-xmuart-cadena-uboot.png",
+      "bytes": 176258,
+      "sha256": "18ddba40734b9b10362a69676ccc8485948386a22dafe59753914ad6aebe9ed9"
+    },
+    {
+      "archivo": "galeria/xmuart-2026-12-13/02-uboot-xmuart-radare2.txt",
+      "bytes": 858,
+      "sha256": "ea2de3aa84340fed350f655fc6f43e684015c3fc4804a8f7c6ecc741cba285de"
+    },
+    {
+      "archivo": "galeria/xmuart-2026-12-13/02-uboot-xmuart-valor-predeterminado.png",
+      "bytes": 174974,
+      "sha256": "0091e3bc60c79e638fa15048fe441b6521c4d0a195e9801c00b79c81cacff1fd"
+    },
+    {
+      "archivo": "galeria/xmuart-2026-12-13/03-setenv-guardas-especiales.png",
+      "bytes": 177984,
+      "sha256": "2a96cef60d8d42b1baa737fdce926b6c6fa4a5e68b536d76e54668987391caa2"
+    },
+    {
+      "archivo": "galeria/xmuart-2026-12-13/03-setenv-radare2.txt",
+      "bytes": 1945,
+      "sha256": "d55ae2ed85895e1a7ff7fd71bf03bb6f1099f732a8f484e394ccc418b55c1ac2"
+    },
+    {
+      "archivo": "galeria/xmuart-2026-12-13/04-constante-setenv.png",
+      "bytes": 174808,
+      "sha256": "4aa410dd9ffc404bbcc25ee899886303ac669634ccee2e6b65e8105a66485f47"
+    },
+    {
+      "archivo": "galeria/xmuart-2026-12-13/05-kernel-console-radare2.txt",
+      "bytes": 1344,
+      "sha256": "055d2c4b1b27617784f91944af959c468435eaa61fc9c02d47ab6e786a968d2e"
+    },
+    {
+      "archivo": "galeria/xmuart-2026-12-13/06-kernel-atag-radare2.txt",
+      "bytes": 1341,
+      "sha256": "7cc2cfabfece8ce17a74b6a9aba52e3c0ff8d8fdd372a4efc879984abba93b81"
+    },
+    {
+      "archivo": "galeria/xmuart-2026-12-13/anotadas/ghidra-02-xmuart-valor-defecto-anotada.png",
+      "bytes": 651556,
+      "sha256": "2a1d4f3b7109fffdda99c526232cb7b1d1f1eb8deda53f9ffc6619331ab0a294"
+    },
+    {
+      "archivo": "galeria/xmuart-2026-12-13/anotadas/ghidra-02-xmuart-valor-defecto-anotada.svg",
+      "bytes": 326797,
+      "sha256": "0b59ff3312707642e4fe8703a5a91f731d9398be666239ddb05fc6aec34e91c9"
+    },
+    {
+      "archivo": "galeria/xmuart-2026-12-13/anotadas/ghidra-03-kernel-console-null-anotada.png",
+      "bytes": 553080,
+      "sha256": "21bef61cb5e8ec72a73322dfe8d4a1d3201ba936468572c3559f759eecf6d816"
+    },
+    {
+      "archivo": "galeria/xmuart-2026-12-13/anotadas/ghidra-03-kernel-console-null-anotada.svg",
+      "bytes": 273556,
+      "sha256": "43e0419362101c29a3df08fc1133963fc320b4b01ad2bd3ca141b18bf4f7e881"
+    },
+    {
+      "archivo": "galeria/xmuart-2026-12-13/capturas-ghidra.json",
+      "bytes": 3188,
+      "sha256": "ef504fe41027095a9baa66b9aa8c1d71ed43b49825d7851eb5c501f6f4aae77e"
+    },
+    {
+      "archivo": "galeria/xmuart-2026-12-13/comandos-ghidra.json",
+      "bytes": 1298,
+      "sha256": "a7e773354d34fa5a7e058f92149c3a38a0a8edb88753e438c7787e5620302641"
+    },
+    {
+      "archivo": "galeria/xmuart-2026-12-13/comandos-radare2.json",
+      "bytes": 2563,
+      "sha256": "ac12718e1c7f902843e3077bcefd81da8f1882f920edd7cff5a604e44eed11c5"
+    },
+    {
+      "archivo": "galeria/xmuart-2026-12-13/ghidra-01-setenv-comprobacion.jpg",
+      "bytes": 167076,
+      "sha256": "6682153fb357ccae6da560596444531a846c0dd12bd01eb7c2e815fc7cc76b35"
+    },
+    {
+      "archivo": "galeria/xmuart-2026-12-13/ghidra-01-setenv-comprobacion.png",
+      "bytes": 167076,
+      "sha256": "6682153fb357ccae6da560596444531a846c0dd12bd01eb7c2e815fc7cc76b35"
+    },
+    {
+      "archivo": "galeria/xmuart-2026-12-13/ghidra-02-xmuart-valor-defecto.jpg",
+      "bytes": 169596,
+      "sha256": "985c6b286e64d045df7629561c0ed7a74b552a4f384602e13f064b1a8d10a1e8"
+    },
+    {
+      "archivo": "galeria/xmuart-2026-12-13/ghidra-02-xmuart-valor-defecto.png",
+      "bytes": 169596,
+      "sha256": "985c6b286e64d045df7629561c0ed7a74b552a4f384602e13f064b1a8d10a1e8"
+    },
+    {
+      "archivo": "galeria/xmuart-2026-12-13/ghidra-03-kernel-console-null.jpg",
+      "bytes": 174333,
+      "sha256": "e2049c8e4d15429a8c2482506cbce29091b78ad75063d8fe0a2bb91471948756"
+    },
+    {
+      "archivo": "galeria/xmuart-2026-12-13/ghidra-03-kernel-console-null.png",
+      "bytes": 174333,
+      "sha256": "e2049c8e4d15429a8c2482506cbce29091b78ad75063d8fe0a2bb91471948756"
+    },
+    {
+      "archivo": "galeria/xmuart-2026-12-13/ghidra-04-kernel-atag.jpg",
+      "bytes": 132369,
+      "sha256": "65667a8ef85daa2b44d9899cbd0dc55111f6807fd27472f36b23f5d794062b2c"
+    },
+    {
+      "archivo": "galeria/xmuart-2026-12-13/ghidra-04-kernel-atag.png",
+      "bytes": 132369,
+      "sha256": "65667a8ef85daa2b44d9899cbd0dc55111f6807fd27472f36b23f5d794062b2c"
+    },
+    {
+      "archivo": "galeria/xmuart-2026-12-13/historico-2026-11-06.txt",
+      "bytes": 10736,
+      "sha256": "d5b61e0a5017f3643b68731f539bfa7754b741f14c80bd0767468ff1a372440c"
+    },
+    {
+      "archivo": "galeria/xmuart-2026-12-13/procedencia.json",
+      "bytes": 2272,
+      "sha256": "c139fded75eaec7387e3a87f7d9004915c583c12dd1e546d48004e293f9623be"
+    },
+    {
+      "archivo": "originales/diagramas/lab-02-firmware.drawio.png",
+      "bytes": 5607509,
+      "sha256": "4471067a72659efcf696c8cfd65c76f1aea7b135d4a01952869a21d9fb672327"
+    },
+    {
+      "archivo": "originales/diagramas/lab-03-comunicaciones.drawio.png",
+      "bytes": 1376562,
+      "sha256": "4ac79281d68c1d0f191d9d9c4e2b78658716d7d5a7bc485b9c58cfe4309d7b83"
+    },
+    {
+      "archivo": "originales/diagramas/laboratorios-tmic.drawio",
+      "bytes": 4841673,
+      "sha256": "7880ec5126216643bc07661cbf94d75effe75947253a309c69c3f1a076c84e3d"
+    },
+    {
       "archivo": "originales/figura-1-1.png",
       "bytes": 1065998,
       "sha256": "fa7679868b0f565bb9d50509996614dad767d3f2ef656697cd68695aacae5baa"
@@ -608,13 +1181,13 @@
     },
     {
       "archivo": "procedencia.json",
-      "bytes": 35176,
-      "sha256": "0e00a4325e632dae4a5ccaa944066c8905b6d2f0f297b2b094eca590bead7d10"
+      "bytes": 71420,
+      "sha256": "c39fb31eb291ec173f1277cd5f9a4e0eca3849593a3b1da03f8b64cfe1411e29"
     },
     {
       "archivo": "README.md",
-      "bytes": 2663,
-      "sha256": "f266fef8db09d0d17529490f5f3c31065e005b365be638829b290caf831c9000"
+      "bytes": 11208,
+      "sha256": "3d4b85306fb19f8fee0d9e5c4a3a28a3a0804c8e2298b308b4b8808d98dbcef9"
     },
     {
       "archivo": "scripts/captura-uart.ps1",
@@ -625,6 +1198,16 @@
       "archivo": "scripts/completar-uart.ps1",
       "bytes": 11549,
       "sha256": "99590deb233be327ddcbe9af11075e574453e9e84cf041a605154088dba38097"
+    },
+    {
+      "archivo": "scripts/ghidra-xmuart/build_ghidra.py",
+      "bytes": 2519,
+      "sha256": "5398271a6fb003c29b170b7d46f708626c4a69f123796f49eebb0c52393b7d7b"
+    },
+    {
+      "archivo": "scripts/ghidra-xmuart/PrepareXmuart.java",
+      "bytes": 5574,
+      "sha256": "e86b1d22ab9de86d7e134986454c9abb56f017ab5b32714fb89511a32c53dc2d"
     },
     {
       "archivo": "scripts/inventariar-regiones-firmware.cjs",

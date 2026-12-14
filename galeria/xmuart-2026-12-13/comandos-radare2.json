@@ -1,0 +1,97 @@
+{
+  "version": "radare2 5.5.0 0 @ linux-x86-64 git.5.5.0\ncommit: unknown build:",
+  "commands": [
+    {
+      "file": "02-uboot-xmuart-radare2.txt",
+      "argv": [
+        "/usr/bin/r2",
+        "-n",
+        "-q",
+        "-a",
+        "arm",
+        "-b",
+        "32",
+        "-m",
+        "0x08000000",
+        "-e",
+        "scr.color=0",
+        "-e",
+        "asm.comments=true",
+        "-c",
+        "e asm.lines=false; f str.xmuart 7 @ 0x0801f218; f str.xmauto 7 @ 0x0801f21f; f str.nfsc 5 @ 0x0802227c; pd 13 @ 0x08000ee0;q",
+        "<firmware-particiones>/boot.bin"
+      ],
+      "stderr": "",
+      "returncode": 0
+    },
+    {
+      "file": "03-setenv-radare2.txt",
+      "argv": [
+        "/usr/bin/r2",
+        "-n",
+        "-q",
+        "-a",
+        "arm",
+        "-b",
+        "32",
+        "-m",
+        "0x08000000",
+        "-e",
+        "scr.color=0",
+        "-e",
+        "asm.comments=true",
+        "-c",
+        "e asm.lines=false; f str.xmuart 7 @ 0x0801f218; f str.xmauto 7 @ 0x0801f21f; f str.nfsc 5 @ 0x0802227c; CCu r5 es el nombre de variable: argv[1] @ 0x0800a934; CCu argv[2]: argumento adicional exigido @ 0x0800a948; CCu compara con la cadena nfsc @ 0x0800a950; CCu coincidencia: pasa a tomar argv[3] @ 0x0800a958; CCu fallo: salida sin aplicar el cambio @ 0x0800a95c; CCu caso xmuart: vuelve a la misma comprobacion @ 0x0800a960; CCu argv[3]: valor que se quiere asignar @ 0x0800a980; pd 25 @ 0x0800a934;q",
+        "<firmware-particiones>/boot.bin"
+      ],
+      "stderr": "",
+      "returncode": 0
+    },
+    {
+      "file": "05-kernel-console-radare2.txt",
+      "argv": [
+        "/usr/bin/r2",
+        "-n",
+        "-q",
+        "-a",
+        "arm",
+        "-b",
+        "32",
+        "-m",
+        "0xc0008000",
+        "-e",
+        "scr.color=0",
+        "-e",
+        "asm.comments=true",
+        "-c",
+        "e asm.lines=false; f str.null 5 @ 0xc039637c; pd 23 @ 0xc03e8408;q",
+        "/tmp/tmic-xmuart-20261213-kid3yg3j/kernel-arm-descomprimido.bin"
+      ],
+      "stderr": "",
+      "returncode": 0
+    },
+    {
+      "file": "06-kernel-atag-radare2.txt",
+      "argv": [
+        "/usr/bin/r2",
+        "-n",
+        "-q",
+        "-a",
+        "arm",
+        "-b",
+        "32",
+        "-m",
+        "0xc0008000",
+        "-e",
+        "scr.color=0",
+        "-e",
+        "asm.comments=true",
+        "-c",
+        "e asm.lines=false; pd 24 @ 0xc03e4fc4;q",
+        "/tmp/tmic-xmuart-20261213-kid3yg3j/kernel-arm-descomprimido.bin"
+      ],
+      "stderr": "",
+      "returncode": 0
+    }
+  ]
+}

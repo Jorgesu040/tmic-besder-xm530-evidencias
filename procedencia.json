@@ -768,5 +768,761 @@
     "sha256_fuente": "f5e1d46627bfe7e80dbe74da3a58637f98b0c41b3f1a9504190b2c2812001c09",
     "sha256": "f5e1d46627bfe7e80dbe74da3a58637f98b0c41b3f1a9504190b2c2812001c09",
     "adaptado": true
+  },
+  {
+    "archivo": "capturas/icsee-sesiones/final_04_live.png",
+    "fuente": "final_04_live.png",
+    "sha256_fuente": "41cd7648936a0627f7e8d0f4fdb70c9c03bbd85b1c38d5311c21f69d6632c4e8",
+    "sha256": "41cd7648936a0627f7e8d0f4fdb70c9c03bbd85b1c38d5311c21f69d6632c4e8",
+    "adaptado": false
+  },
+  {
+    "archivo": "capturas/icsee-sesiones/final_45_live.png",
+    "fuente": "final_45_live.png",
+    "sha256_fuente": "b308b48e491b0a09b920953277c8528d6a7da0b891a03f157f8355185086ddc6",
+    "sha256": "b308b48e491b0a09b920953277c8528d6a7da0b891a03f157f8355185086ddc6",
+    "adaptado": false
+  },
+  {
+    "archivo": "capturas/icsee-sesiones/final_73_cloud_loaded.png",
+    "fuente": "final_73_cloud_loaded.png",
+    "sha256_fuente": "aa7286446cb911eecb59545611ee6f31f38f8a0cc70e000e2f4ff5803818842a",
+    "sha256": "aa7286446cb911eecb59545611ee6f31f38f8a0cc70e000e2f4ff5803818842a",
+    "adaptado": false
+  },
+  {
+    "archivo": "capturas/icsee-sesiones/final_A_09_add.png",
+    "fuente": "final_A_09_add.png",
+    "sha256_fuente": "46c843e4b12704fb9d8b77766052437e0976ff8dbeaabe440ee271c1de6b19ae",
+    "sha256": "46c843e4b12704fb9d8b77766052437e0976ff8dbeaabe440ee271c1de6b19ae",
+    "adaptado": false
+  },
+  {
+    "archivo": "capturas/icsee-sesiones/final_A_10_add_device.png",
+    "fuente": "final_A_10_add_device.png",
+    "sha256_fuente": "0f6e476a4bc565d712de8ab907ac8270951f309a33b37f46ad6c6d0ee5a63a87",
+    "sha256": "0f6e476a4bc565d712de8ab907ac8270951f309a33b37f46ad6c6d0ee5a63a87",
+    "adaptado": false
+  },
+  {
+    "archivo": "capturas/icsee-sesiones/final_A_12_nearby.png",
+    "fuente": "final_A_12_nearby.png",
+    "sha256_fuente": "537b76e8ee0b36e0dc624e7ed09f55b2c3ccc2245c4cc36ec4892d455f88b6cc",
+    "sha256": "537b76e8ee0b36e0dc624e7ed09f55b2c3ccc2245c4cc36ec4892d455f88b6cc",
+    "adaptado": false
+  },
+  {
+    "archivo": "capturas/icsee-sesiones/final_A_15_live.png",
+    "fuente": "final_A_15_live.png",
+    "sha256_fuente": "8d9b19cbe50fbd38e9da839be878739c3bebcd4343d1b118cf194f8961d4a29d",
+    "sha256": "8d9b19cbe50fbd38e9da839be878739c3bebcd4343d1b118cf194f8961d4a29d",
+    "adaptado": false
+  },
+  {
+    "archivo": "capturas/icsee-sesiones/final_A_18_light.png",
+    "fuente": "final_A_18_light.png",
+    "sha256_fuente": "bcb32951bb1a07c8de438645453066c471905877688fbfa89e56e1309228996e",
+    "sha256": "bcb32951bb1a07c8de438645453066c471905877688fbfa89e56e1309228996e",
+    "adaptado": false
+  },
+  {
+    "archivo": "capturas/icsee-sesiones/final_A_20_ai.png",
+    "fuente": "final_A_20_ai.png",
+    "sha256_fuente": "c82eb104849d32303898224b0650a748978a1f7233d909ffc01ea3587a1194dd",
+    "sha256": "c82eb104849d32303898224b0650a748978a1f7233d909ffc01ea3587a1194dd",
+    "adaptado": false
+  },
+  {
+    "archivo": "capturas/icsee-sesiones/final_A_21_snapshot.png",
+    "fuente": "final_A_21_snapshot.png",
+    "sha256_fuente": "b9b0cb404306c6fa44ace609cd5f85ca6aea6dd2699e664cefbd3de0cac7fabc",
+    "sha256": "b9b0cb404306c6fa44ace609cd5f85ca6aea6dd2699e664cefbd3de0cac7fabc",
+    "adaptado": false
+  },
+  {
+    "archivo": "capturas/icsee-sesiones/final_A_22_record.png",
+    "fuente": "final_A_22_record.png",
+    "sha256_fuente": "864d5cec738915495f4bb8fa85e67de8c928dece5357f63a367bd5e2fba6b8db",
+    "sha256": "864d5cec738915495f4bb8fa85e67de8c928dece5357f63a367bd5e2fba6b8db",
+    "adaptado": false
+  },
+  {
+    "archivo": "capturas/shodan-agregados/fw-sin-resultados.png",
+    "fuente": "fw-sin-resultados.png",
+    "sha256_fuente": "bafce85c03c62fb858e59cfc0973700a0a33ebb99e6adacb2388d2e4519f5560",
+    "sha256": "bafce85c03c62fb858e59cfc0973700a0a33ebb99e6adacb2388d2e4519f5560",
+    "adaptado": false
+  },
+  {
+    "archivo": "capturas/shodan-agregados/h264-consulta.png",
+    "fuente": "h264-consulta.png",
+    "sha256_fuente": "8274203d4def3784c0f1977fb0b28fb004dc81f11c1f70af054d435c1bff6d61",
+    "sha256": "8274203d4def3784c0f1977fb0b28fb004dc81f11c1f70af054d435c1bff6d61",
+    "adaptado": false
+  },
+  {
+    "archivo": "capturas/shodan-agregados/h264-totales.png",
+    "fuente": "h264-totales.png",
+    "sha256_fuente": "289206617bfaa5cfc5631f822c5c672838156e81a0cc2b7c6a1cf243ceb475bf",
+    "sha256": "289206617bfaa5cfc5631f822c5c672838156e81a0cc2b7c6a1cf243ceb475bf",
+    "adaptado": false
+  },
+  {
+    "archivo": "capturas/shodan-agregados/hsoap-consulta.png",
+    "fuente": "hsoap-consulta.png",
+    "sha256_fuente": "d33a177e407aa3092eb681e0207e3c823a7e3401087ed131c4e7c995847f7547",
+    "sha256": "d33a177e407aa3092eb681e0207e3c823a7e3401087ed131c4e7c995847f7547",
+    "adaptado": false
+  },
+  {
+    "archivo": "capturas/shodan-agregados/hsoap-totales.png",
+    "fuente": "hsoap-totales.png",
+    "sha256_fuente": "b564dc5dede750c1b295a0500d97ea9dfe9f5cd91099736f036d3fa1d687f6e7",
+    "sha256": "b564dc5dede750c1b295a0500d97ea9dfe9f5cd91099736f036d3fa1d687f6e7",
+    "adaptado": false
+  },
+  {
+    "archivo": "capturas/shodan-agregados/model-sin-resultados.png",
+    "fuente": "model-sin-resultados.png",
+    "sha256_fuente": "150260acfff37f5dfbf0f146ad58e56819d11ea7a0c0cf45ffb4512d5aea4de3",
+    "sha256": "150260acfff37f5dfbf0f146ad58e56819d11ea7a0c0cf45ffb4512d5aea4de3",
+    "adaptado": false
+  },
+  {
+    "archivo": "capturas/shodan-agregados/nets-consulta.png",
+    "fuente": "nets-consulta.png",
+    "sha256_fuente": "6b260a1ce9d0f611c6bf3976b9bbe008aecc93ae18b1899b1896efb21624a4ac",
+    "sha256": "6b260a1ce9d0f611c6bf3976b9bbe008aecc93ae18b1899b1896efb21624a4ac",
+    "adaptado": false
+  },
+  {
+    "archivo": "capturas/shodan-agregados/nets-totales.png",
+    "fuente": "nets-totales.png",
+    "sha256_fuente": "38feef12af6a629364071cf5432f779cecd2b2014fbebf74db086e6fcfabd267",
+    "sha256": "38feef12af6a629364071cf5432f779cecd2b2014fbebf74db086e6fcfabd267",
+    "adaptado": false
+  },
+  {
+    "archivo": "capturas/shodan-agregados/netsurveillance-title-port80-2026-12-14.jpg",
+    "fuente": "netsurveillance-title-port80-2026-12-14.jpg",
+    "sha256_fuente": "bc287f9aaf0b67d56c79cb8cbd9db906c9c5b06d242a93702af9d1684866607b",
+    "sha256": "bc287f9aaf0b67d56c79cb8cbd9db906c9c5b06d242a93702af9d1684866607b",
+    "adaptado": false
+  },
+  {
+    "archivo": "capturas/shodan-agregados/netsurveillance-title-totales-2026-12-14.png",
+    "fuente": "netsurveillance-title-totales-2026-12-14.png",
+    "sha256_fuente": "bc5858322ded55d73f86239b42ecc34c205f3a4e425a0486e9036bfc1c361d6c",
+    "sha256": "bc5858322ded55d73f86239b42ecc34c205f3a4e425a0486e9036bfc1c361d6c",
+    "adaptado": false
+  },
+  {
+    "archivo": "capturas/shodan-agregados/shodan-consultas-2026-12-13.png",
+    "fuente": "shodan-consultas-2026-12-13.png",
+    "sha256_fuente": "e8d496902f697aa627f1ca2cb4d42c3290d6adc91000a0905583663b75b12ed9",
+    "sha256": "e8d496902f697aa627f1ca2cb4d42c3290d6adc91000a0905583663b75b12ed9",
+    "adaptado": false
+  },
+  {
+    "archivo": "datos/2026-12-04-inventario-candidatos-firmware.csv",
+    "fuente": "2026-12-04-inventario-candidatos-firmware.csv",
+    "sha256_fuente": "b128ce5b8df149c1c0eda48dd66bcfcb2cf9ac490f780955c8bb976329e286ef",
+    "sha256": "b128ce5b8df149c1c0eda48dd66bcfcb2cf9ac490f780955c8bb976329e286ef",
+    "adaptado": false
+  },
+  {
+    "archivo": "datos/2026-12-04-inventario-candidatos-firmware.xlsx",
+    "fuente": "2026-12-04-inventario-candidatos-firmware.xlsx",
+    "sha256_fuente": "b84ac27d7d07a85a687c59328779beecd225e386e0aa1526d47d3387dd17ee28",
+    "sha256": "c6ec168e536590c8b286f0d9e19d53f60cf13780458004d565add576fe58926e",
+    "adaptado": true
+  },
+  {
+    "archivo": "datos/icsee-sesiones/campana-icsee-analisis.md",
+    "fuente": "ANALISIS_APK.md",
+    "sha256_fuente": "cff4ed542d79d952b95c48bf390f6c717b4e3bb01e6c501360d8a209213d06a2",
+    "sha256": "7a8ea7fd54b52e1812699932ce5bb2e9b7f409f5338c1fcae0503e57eecf3bad",
+    "adaptado": true
+  },
+  {
+    "archivo": "datos/icsee-sesiones/ensayos-previos-readme.md",
+    "fuente": "README.md",
+    "sha256_fuente": "cff04e30eeda2847463fea16b0b8cc81cc3e7453e83fedaa5f79efea721708eb",
+    "sha256": "665d9733ad260f8129cf70217b3ad7c7c053d1376d498790617fcfd62be3a150",
+    "adaptado": true
+  },
+  {
+    "archivo": "datos/icsee-sesiones/sesion-local-final-network-summary.txt",
+    "fuente": "network_summary.txt",
+    "sha256_fuente": "f83a20ed07d779f9d96b4b17d2b6f93ac3978e8d76659069c3ae2e8d8090c5a8",
+    "sha256": "26b19d629d94c074e426f0abbb44ce868a138dfa4e80066c7c27aa74340bf595",
+    "adaptado": true
+  },
+  {
+    "archivo": "datos/icsee-sesiones/sesion-local-final-readme.md",
+    "fuente": "README.md",
+    "sha256_fuente": "29c0ce668c97e77a78cdef4de9f694b105e87108d3ecd494487d7cf9cb198c9a",
+    "sha256": "ed460a73cad727a4c66ef8b4dc4c90a7c9dc9271d5dfe8a8c4fb9c239bd0c7b1",
+    "adaptado": true
+  },
+  {
+    "archivo": "datos/icsee-sesiones/sesion-local-previa-timeline.md",
+    "fuente": "timeline.md",
+    "sha256_fuente": "8f28647a265d21f0bbef3ed8c2af9239359c0830afd95dfd7c0b4d7d24b114a2",
+    "sha256": "8965d50228a54b63657c5dccdf9cbc84d031f492d8eb4ef8969c2f255d52bf91",
+    "adaptado": true
+  },
+  {
+    "archivo": "datos/icsee-sesiones/sesion-remota-network-summary.txt",
+    "fuente": "network_summary.txt",
+    "sha256_fuente": "bee6fa292d9c711bcfd11ca0bd24fa99148ff9d2188c97c56f7c95ebc28bd60f",
+    "sha256": "24316666bfb262e3e7c855cb78d29de0eda85ebad84be16d682f9a96e14aefb2",
+    "adaptado": true
+  },
+  {
+    "archivo": "datos/icsee-sesiones/sesion-remota-readme.md",
+    "fuente": "README.md",
+    "sha256_fuente": "90c04b675639f2545c79acf0f0e92c962bb3b60924632ba56e61a20009923cf1",
+    "sha256": "31fa4e24898175f0b2a1f397544be72f1ce30ac36ed07d99cdf0f4db8790f066",
+    "adaptado": true
+  },
+  {
+    "archivo": "datos/icsee-sesiones/verificacion-sesiones.txt",
+    "fuente": "verificacion.txt",
+    "sha256_fuente": "341ad8052a7a950b144781bfdb34554ca9a10e9c00cbc78cacbd3ff5e783579b",
+    "sha256": "6afd7552de2d8c85359eed7829ef6e74655b94585e44ae173af4d881fa0be64f",
+    "adaptado": true
+  },
+  {
+    "archivo": "datos/sofia-program-headers.txt",
+    "fuente": "sofia-program-headers.txt",
+    "sha256_fuente": "11c6fedfba80fecf183abef90d2b425bbd1bf569710884988c00a880a27f8b2a",
+    "sha256": "11c6fedfba80fecf183abef90d2b425bbd1bf569710884988c00a880a27f8b2a",
+    "adaptado": false
+  },
+  {
+    "archivo": "docs/firmware/2026-12-04-dosier-candidatos-firmware.md",
+    "fuente": "2026-12-04-dosier-candidatos-firmware.md",
+    "sha256_fuente": "42983d7abd9bd80bae1624a0641cd5e86db0df72545ec036be36b75a49439068",
+    "sha256": "42983d7abd9bd80bae1624a0641cd5e86db0df72545ec036be36b75a49439068",
+    "adaptado": false
+  },
+  {
+    "archivo": "docs/firmware/2026-12-10-triage-binarios-xm530.md",
+    "fuente": "2026-12-10-triage-binarios-xm530.md",
+    "sha256_fuente": "7e2aaa5acbea8ee75d92635117d345640bfd4826e1c732d11a9ed7592972c3ca",
+    "sha256": "530a5d84aac2f64ee40eadf84b0c87723ae8488486b16ac4e9c23fb705037d41",
+    "adaptado": true
+  },
+  {
+    "archivo": "docs/firmware/2026-12-11-auditoria-upgrade-xm530.md",
+    "fuente": "2026-12-11-auditoria-upgrade-xm530.md",
+    "sha256_fuente": "7da7aab1069dd7802670994a587cc50e2ffa9d0de6f1982e35fcebb255ba9316",
+    "sha256": "5e653c09fb6010ca101fc7a84d8f7afc2d52766c7fb9d3b119547720e089d27a",
+    "adaptado": true
+  },
+  {
+    "archivo": "docs/firmware/2026-12-11-logs-camara-xm530.md",
+    "fuente": "2026-12-11-logs-camara-xm530.md",
+    "sha256_fuente": "25e96d30770052fcc0ce42fd66ee9ccea7955c343376e477206bddb617639a68",
+    "sha256": "e092d875cfae4c6f9c31ff7f8206a76e7861586cf9cb303d872d881de25e97ee",
+    "adaptado": true
+  },
+  {
+    "archivo": "docs/firmware/2026-12-13-xmuart-uboot-y-consola.md",
+    "fuente": "2026-12-13-xmuart-uboot-y-consola.md",
+    "sha256_fuente": "a8d7204976b5ca3e850f76e165a210bcd564ba9677af9ba753754c578f01b26d",
+    "sha256": "1e39f2b8eaf4707d7c97fedee452eb041b71d5b24876dffd658e8b825076bfd3",
+    "adaptado": true
+  },
+  {
+    "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-armbenv-auditoria-logica.md",
+    "fuente": "2026-12-06-armbenv-auditoria-logica.md",
+    "sha256_fuente": "191243482b7dc7ec23abcba799768d279def89e49b0795a3f556886e5dbe010c",
+    "sha256": "191243482b7dc7ec23abcba799768d279def89e49b0795a3f556886e5dbe010c",
+    "adaptado": false
+  },
+  {
+    "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-arranque-init-auditoria-logica.md",
+    "fuente": "2026-12-06-arranque-init-auditoria-logica.md",
+    "sha256_fuente": "f870cf67a07310d59b240bf5049f72f858cde81ca25fdf478a17207c8e291a60",
+    "sha256": "f870cf67a07310d59b240bf5049f72f858cde81ca25fdf478a17207c8e291a60",
+    "adaptado": false
+  },
+  {
+    "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-cloud-canal-trust-auditoria.md",
+    "fuente": "2026-12-06-cloud-canal-trust-auditoria.md",
+    "sha256_fuente": "bea469fbc6b68ed3490f45f795214604df637ab22aaac04f71f1b84592c0e28f",
+    "sha256": "bea469fbc6b68ed3490f45f795214604df637ab22aaac04f71f1b84592c0e28f",
+    "adaptado": false
+  },
+  {
+    "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-config-fabrica-postura-seguridad.md",
+    "fuente": "2026-12-06-config-fabrica-postura-seguridad.md",
+    "sha256_fuente": "c499684fbca86f91dc3001bd897f5d7539aaf400097981a90482b7a9af36f3b6",
+    "sha256": "c499684fbca86f91dc3001bd897f5d7539aaf400097981a90482b7a9af36f3b6",
+    "adaptado": false
+  },
+  {
+    "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-config-runtime-mtd5-auditoria.md",
+    "fuente": "2026-12-06-config-runtime-mtd5-auditoria.md",
+    "sha256_fuente": "22e3ed555181bbcf4f0b8a985abcbd5b29997e34b50bf6499c8b057902ac6a00",
+    "sha256": "22e3ed555181bbcf4f0b8a985abcbd5b29997e34b50bf6499c8b057902ac6a00",
+    "adaptado": false
+  },
+  {
+    "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-drivers-kernel-triage.md",
+    "fuente": "2026-12-06-drivers-kernel-triage.md",
+    "sha256_fuente": "7934900c115654d5e2d53434ce7c9436362d7f2701e8eda5983e6d12c53960d0",
+    "sha256": "7934900c115654d5e2d53434ce7c9436362d7f2701e8eda5983e6d12c53960d0",
+    "adaptado": false
+  },
+  {
+    "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-dvrhelper-auditoria-logica.md",
+    "fuente": "2026-12-06-dvrhelper-auditoria-logica.md",
+    "sha256_fuente": "fe0859bb6a393f87dfae6563d02d528ff1f9b4f11afbf55cc29c0f45ee520bfd",
+    "sha256": "fe0859bb6a393f87dfae6563d02d528ff1f9b4f11afbf55cc29c0f45ee520bfd",
+    "adaptado": false
+  },
+  {
+    "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-isp-debug-clasificacion.md",
+    "fuente": "2026-12-06-isp-debug-clasificacion.md",
+    "sha256_fuente": "9b127a9717995282852dc585ddba4e925abf9c55ba297cc7e7801b885671ca45",
+    "sha256": "9b127a9717995282852dc585ddba4e925abf9c55ba297cc7e7801b885671ca45",
+    "adaptado": false
+  },
+  {
+    "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-libdvr-auditoria-logica.md",
+    "fuente": "2026-12-06-libdvr-auditoria-logica.md",
+    "sha256_fuente": "07ae034e03c2f03a293fbcd0080445f530d4e7bc1d7dd9df7bf63bc4d480109f",
+    "sha256": "07ae034e03c2f03a293fbcd0080445f530d4e7bc1d7dd9df7bf63bc4d480109f",
+    "adaptado": false
+  },
+  {
+    "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-libxmcrypto-auditoria-logica.md",
+    "fuente": "2026-12-06-libxmcrypto-auditoria-logica.md",
+    "sha256_fuente": "7099dd3e936daec98fb6f0e4059791e77120af5ab95090f64e4b08cce77fa5a3",
+    "sha256": "7099dd3e936daec98fb6f0e4059791e77120af5ab95090f64e4b08cce77fa5a3",
+    "adaptado": false
+  },
+  {
+    "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-mmz-kernel-auditoria-logica.md",
+    "fuente": "2026-12-06-mmz-kernel-auditoria-logica.md",
+    "sha256_fuente": "50bbb0dac9ed09e43ddf80a3afb3ffa0954b12c612cf93dc8625fc128aa80dc8",
+    "sha256": "50bbb0dac9ed09e43ddf80a3afb3ffa0954b12c612cf93dc8625fc128aa80dc8",
+    "adaptado": false
+  },
+  {
+    "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-netiptelnet-command-exec-sofia.md",
+    "fuente": "2026-12-06-netiptelnet-command-exec-sofia.md",
+    "sha256_fuente": "1191fe663265be8fb9b1bfa6d5e74e2336ef30a811eebd0c7583638b418250e7",
+    "sha256": "1191fe663265be8fb9b1bfa6d5e74e2336ef30a811eebd0c7583638b418250e7",
+    "adaptado": false
+  },
+  {
+    "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-revision-independiente-firmware.md",
+    "fuente": "2026-12-06-revision-independiente-firmware.md",
+    "sha256_fuente": "4d31de58ab7df6217f4b9d6a1b8fd499be5ee9e7536106a280daa52812e954c9",
+    "sha256": "b5ac7068f970a5052bbabbfb895b2aed6b320de3dc8ffc92188cc2cadbe5d8ec",
+    "adaptado": true
+  },
+  {
+    "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-sintesis-auditoria-firmware.md",
+    "fuente": "2026-12-06-sintesis-auditoria-firmware.md",
+    "sha256_fuente": "f8080aaa134294106808a878a8164b36b2905bf0fda70bf0048a08c88e526270",
+    "sha256": "f8080aaa134294106808a878a8164b36b2905bf0fda70bf0048a08c88e526270",
+    "adaptado": false
+  },
+  {
+    "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-sofia-upgrader-auditoria-logica.md",
+    "fuente": "2026-12-06-sofia-upgrader-auditoria-logica.md",
+    "sha256_fuente": "ebb2ae0a5335ceeed6c1a1dcc2427dfce0c0f24b0aa69e52493db04acb78189e",
+    "sha256": "ebb2ae0a5335ceeed6c1a1dcc2427dfce0c0f24b0aa69e52493db04acb78189e",
+    "adaptado": false
+  },
+  {
+    "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-tablero-revision-firmware.md",
+    "fuente": "2026-12-06-tablero-revision-firmware.md",
+    "sha256_fuente": "cec2d6a40dd2231a2b7a0193ed6a48e1c9feea2c3bb85a2bc258d770c065e64f",
+    "sha256": "cec2d6a40dd2231a2b7a0193ed6a48e1c9feea2c3bb85a2bc258d770c065e64f",
+    "adaptado": false
+  },
+  {
+    "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-upgrader-auditoria-logica.md",
+    "fuente": "2026-12-06-upgrader-auditoria-logica.md",
+    "sha256_fuente": "5fa6ad29f7cdbf93293bfce9adef0bd0209475cfd4d64fc1e2d22a9643c201a4",
+    "sha256": "5fa6ad29f7cdbf93293bfce9adef0bd0209475cfd4d64fc1e2d22a9643c201a4",
+    "adaptado": false
+  },
+  {
+    "archivo": "docs/firmware/auditoria-2026-12-06/2026-12-06-web-ui-ocx-auditoria.md",
+    "fuente": "2026-12-06-web-ui-ocx-auditoria.md",
+    "sha256_fuente": "9098b3839fcb244b313f232503df1fa5aa957274922d05d9546a3976fa0ff4de",
+    "sha256": "9098b3839fcb244b313f232503df1fa5aa957274922d05d9546a3976fa0ff4de",
+    "adaptado": false
+  },
+  {
+    "archivo": "docs/movil/2026-12-11-arquitectura-mitm-xm530.md",
+    "fuente": "2026-12-11-arquitectura-mitm-xm530.md",
+    "sha256_fuente": "13c5d5209f4a592814ad31877267cae45a4b4869231724b4c55f28a1f0942ac7",
+    "sha256": "643603b289d9d4664123ab9357bb304ef67312c48973f1fd51b8e9aebfb1c295",
+    "adaptado": true
+  },
+  {
+    "archivo": "docs/movil/2026-12-11-camara-internet-tls-xm530.md",
+    "fuente": "2026-12-11-camara-internet-tls-xm530.md",
+    "sha256_fuente": "5baeff63d4068c5a2ab9af07d75df10e64b832335e2402ace5a6751ec6588c3e",
+    "sha256": "68b8b4bef4c60a2cb24b43ef535714fe5aa7ae85860481f9314ec6d4e6fc8b2b",
+    "adaptado": true
+  },
+  {
+    "archivo": "docs/movil/2026-12-11-nube-app-xmeye-xm530.md",
+    "fuente": "2026-12-11-nube-app-xmeye-xm530.md",
+    "sha256_fuente": "1824a29749a8a413b6d6339a8fdf6ce772336b4355935b5330be1cd4a95cc9b9",
+    "sha256": "eadf65d08e0f070e8fa29ba15ad54607e34190fcce0f697199cd0f30456431f0",
+    "adaptado": true
+  },
+  {
+    "archivo": "docs/movil/2026-12-11-nube-dss-plano-xm530.md",
+    "fuente": "2026-12-11-nube-dss-plano-xm530.md",
+    "sha256_fuente": "704a9488758d780c25cddbd99a0dd2eaac43e36830d95e01c4fb7c583bf9a49f",
+    "sha256": "0dc78a95cf1ac352fc84c9867d1b3a22fab6c22e2c581beaa4089376867989a3",
+    "adaptado": true
+  },
+  {
+    "archivo": "docs/movil/2026-12-12-captura-icsee-a-b.md",
+    "fuente": "2026-12-12-captura-icsee-a-b.md",
+    "sha256_fuente": "831eae84039f6717ea9befdeedaa31ded507a743d832d263c92fba753a04be5a",
+    "sha256": "ceb96bf06382861b82551b5234a188bcd592f60b5a1f015e0d286223ac14d63e",
+    "adaptado": true
+  },
+  {
+    "archivo": "docs/movil/2026-12-12-icsee-vs-xmeye.md",
+    "fuente": "2026-12-12-icsee-vs-xmeye.md",
+    "sha256_fuente": "20b27a8ea4481a887b51eec042e6f9d9e08c39278b1e0b31d2222cd78426e405",
+    "sha256": "5fca8e7ab4c3059291ed2b1485abf729a7bbc57219f5d541ed9fb8db204b40b0",
+    "adaptado": true
+  },
+  {
+    "archivo": "docs/movil/2026-12-12-mitm-reverse-http-xm530.md",
+    "fuente": "2026-12-12-mitm-reverse-http-xm530.md",
+    "sha256_fuente": "4e670a5b7218d6fae6900d2d3002a73829f24b24f4899d8852ebd984584db2e9",
+    "sha256": "4fd707bfe54e773f825d22eac778e6dc8f3b0c66e042ab49032da8076c09e19d",
+    "adaptado": true
+  },
+  {
+    "archivo": "docs/movil/2026-12-12-montaje-passthrough-kali-xm530.md",
+    "fuente": "2026-12-12-montaje-passthrough-kali-xm530.md",
+    "sha256_fuente": "857aa53a22643f30d353263d691ed3fb10ba3ad1298ab60b4aee5c91e88011b7",
+    "sha256": "aa1d67dd2ec0539fd233683b41e61c0c7ddf72870488e7cbb82adbdee49e5ce5",
+    "adaptado": true
+  },
+  {
+    "archivo": "docs/shodan/2026-12-11-exposicion-shodan-xm530.md",
+    "fuente": "2026-12-11-exposicion-shodan-xm530.md",
+    "sha256_fuente": "eb83651cc09202543ebcee51d33a9cf977c8ed37bf1f3362d65c58c07c9c080b",
+    "sha256": "bc59d979b480987cd91e940a253b09777bf440f6d57b1e309ec75bdeb385a06e",
+    "adaptado": true
+  },
+  {
+    "archivo": "docs/shodan/2026-12-11-shodan-queries-xm530.md",
+    "fuente": "2026-12-11-shodan-queries-xm530.md",
+    "sha256_fuente": "4129bfe0e62dd5c89d29c33169f2585530e21abe4b8fc666ee0559ebfb5a0a80",
+    "sha256": "4129bfe0e62dd5c89d29c33169f2585530e21abe4b8fc666ee0559ebfb5a0a80",
+    "adaptado": false
+  },
+  {
+    "archivo": "figuras/diciembre/30-icsee-video-local.png",
+    "fuente": "30-icsee-video-local.png",
+    "sha256_fuente": "135b762ede39e1cccea4490ed3247e0858e2ed6de63c4daf767f27767e567f4d",
+    "sha256": "135b762ede39e1cccea4490ed3247e0858e2ed6de63c4daf767f27767e567f4d",
+    "adaptado": false
+  },
+  {
+    "archivo": "figuras/diciembre/30-icsee-video-local.svg",
+    "fuente": "30-icsee-video-local.svg",
+    "sha256_fuente": "1e0502b31b3909333e7e0501d67c8e55992ac47aa14212f8717ae8863c3d7bb6",
+    "sha256": "1e0502b31b3909333e7e0501d67c8e55992ac47aa14212f8717ae8863c3d7bb6",
+    "adaptado": false
+  },
+  {
+    "archivo": "figuras/diciembre/31-icsee-pad-ptz.png",
+    "fuente": "31-icsee-pad-ptz.png",
+    "sha256_fuente": "6f23f8d573b77a9a9144ef0648b1e313a4fa3f14b6b82ad3e09015b41ca03e7a",
+    "sha256": "6f23f8d573b77a9a9144ef0648b1e313a4fa3f14b6b82ad3e09015b41ca03e7a",
+    "adaptado": false
+  },
+  {
+    "archivo": "figuras/diciembre/31-icsee-pad-ptz.svg",
+    "fuente": "31-icsee-pad-ptz.svg",
+    "sha256_fuente": "2b501be0d3214aba6664ae84dfab7c231f5aa7147036ff5d0a6fa5e51e09e6fc",
+    "sha256": "2b501be0d3214aba6664ae84dfab7c231f5aa7147036ff5d0a6fa5e51e09e6fc",
+    "adaptado": false
+  },
+  {
+    "archivo": "figuras/diciembre/32-icsee-wireguard-carga99.png",
+    "fuente": "32-icsee-wireguard-carga99.png",
+    "sha256_fuente": "01804417221196bbaa17ec22dd0034b3b721ee7d7b4e7149046de0e90b20c7e8",
+    "sha256": "01804417221196bbaa17ec22dd0034b3b721ee7d7b4e7149046de0e90b20c7e8",
+    "adaptado": false
+  },
+  {
+    "archivo": "figuras/diciembre/32-icsee-wireguard-carga99.svg",
+    "fuente": "32-icsee-wireguard-carga99.svg",
+    "sha256_fuente": "07a162746253842306319a50535a13aaee0c92c2eec2c42441ba5557d55a293b",
+    "sha256": "07a162746253842306319a50535a13aaee0c92c2eec2c42441ba5557d55a293b",
+    "adaptado": false
+  },
+  {
+    "archivo": "figuras/diciembre/90-icsee-logutils-funsdk-log.png",
+    "fuente": "90-icsee-logutils-funsdk-log.png",
+    "sha256_fuente": "24a82498e3859fe617852a436844027d49ddc1654a115ce5428e0e9d577dacac",
+    "sha256": "24a82498e3859fe617852a436844027d49ddc1654a115ce5428e0e9d577dacac",
+    "adaptado": false
+  },
+  {
+    "archivo": "figuras/diciembre/90-icsee-logutils-funsdk-log.svg",
+    "fuente": "90-icsee-logutils-funsdk-log.svg",
+    "sha256_fuente": "0bbe7467239cc3a8b0e35663cdafd1a0607a4fdbe72cb2f63fa685c5c3fc4e1b",
+    "sha256": "0bbe7467239cc3a8b0e35663cdafd1a0607a4fdbe72cb2f63fa685c5c3fc4e1b",
+    "adaptado": false
+  },
+  {
+    "archivo": "figuras/diciembre/fig1-superficie-ataque.png",
+    "fuente": "fig1-superficie-ataque.png",
+    "sha256_fuente": "312ba56abc5f7b94ff02cd74e7b694cd53262671c61d72469fce444b9d4b0943",
+    "sha256": "312ba56abc5f7b94ff02cd74e7b694cd53262671c61d72469fce444b9d4b0943",
+    "adaptado": false
+  },
+  {
+    "archivo": "figuras/diciembre/fig1-superficie-ataque.svg",
+    "fuente": "fig1-superficie-ataque.svg",
+    "sha256_fuente": "52dd953ad87a7c6ca58431340018a0772ae469c19aff0251c7ec8db76bd95a34",
+    "sha256": "52dd953ad87a7c6ca58431340018a0772ae469c19aff0251c7ec8db76bd95a34",
+    "adaptado": false
+  },
+  {
+    "archivo": "figuras/diciembre/lab-firmware.png",
+    "fuente": "lab-firmware.png",
+    "sha256_fuente": "796b849c7d3e9e232ca40bef56aa56924d3077d0e39a694ac2b74641fa59d719",
+    "sha256": "796b849c7d3e9e232ca40bef56aa56924d3077d0e39a694ac2b74641fa59d719",
+    "adaptado": false
+  },
+  {
+    "archivo": "figuras/diciembre/lab-moviles.png",
+    "fuente": "lab-moviles.png",
+    "sha256_fuente": "0d9b6f43bfacf3486968323e52f95ce33f1ece824bdddb29b63e8a8e4edd7beb",
+    "sha256": "0d9b6f43bfacf3486968323e52f95ce33f1ece824bdddb29b63e8a8e4edd7beb",
+    "adaptado": false
+  },
+  {
+    "archivo": "galeria/xmuart-2026-12-13/01-xmuart-cadena-uboot.png",
+    "fuente": "01-xmuart-cadena-uboot.png",
+    "sha256_fuente": "18ddba40734b9b10362a69676ccc8485948386a22dafe59753914ad6aebe9ed9",
+    "sha256": "18ddba40734b9b10362a69676ccc8485948386a22dafe59753914ad6aebe9ed9",
+    "adaptado": false
+  },
+  {
+    "archivo": "galeria/xmuart-2026-12-13/02-uboot-xmuart-radare2.txt",
+    "fuente": "02-uboot-xmuart-radare2.txt",
+    "sha256_fuente": "ea2de3aa84340fed350f655fc6f43e684015c3fc4804a8f7c6ecc741cba285de",
+    "sha256": "ea2de3aa84340fed350f655fc6f43e684015c3fc4804a8f7c6ecc741cba285de",
+    "adaptado": false
+  },
+  {
+    "archivo": "galeria/xmuart-2026-12-13/02-uboot-xmuart-valor-predeterminado.png",
+    "fuente": "02-uboot-xmuart-valor-predeterminado.png",
+    "sha256_fuente": "0091e3bc60c79e638fa15048fe441b6521c4d0a195e9801c00b79c81cacff1fd",
+    "sha256": "0091e3bc60c79e638fa15048fe441b6521c4d0a195e9801c00b79c81cacff1fd",
+    "adaptado": false
+  },
+  {
+    "archivo": "galeria/xmuart-2026-12-13/03-setenv-guardas-especiales.png",
+    "fuente": "03-setenv-guardas-especiales.png",
+    "sha256_fuente": "2a96cef60d8d42b1baa737fdce926b6c6fa4a5e68b536d76e54668987391caa2",
+    "sha256": "2a96cef60d8d42b1baa737fdce926b6c6fa4a5e68b536d76e54668987391caa2",
+    "adaptado": false
+  },
+  {
+    "archivo": "galeria/xmuart-2026-12-13/03-setenv-radare2.txt",
+    "fuente": "03-setenv-radare2.txt",
+    "sha256_fuente": "d55ae2ed85895e1a7ff7fd71bf03bb6f1099f732a8f484e394ccc418b55c1ac2",
+    "sha256": "d55ae2ed85895e1a7ff7fd71bf03bb6f1099f732a8f484e394ccc418b55c1ac2",
+    "adaptado": false
+  },
+  {
+    "archivo": "galeria/xmuart-2026-12-13/04-constante-setenv.png",
+    "fuente": "04-constante-setenv.png",
+    "sha256_fuente": "4aa410dd9ffc404bbcc25ee899886303ac669634ccee2e6b65e8105a66485f47",
+    "sha256": "4aa410dd9ffc404bbcc25ee899886303ac669634ccee2e6b65e8105a66485f47",
+    "adaptado": false
+  },
+  {
+    "archivo": "galeria/xmuart-2026-12-13/05-kernel-console-radare2.txt",
+    "fuente": "05-kernel-console-radare2.txt",
+    "sha256_fuente": "055d2c4b1b27617784f91944af959c468435eaa61fc9c02d47ab6e786a968d2e",
+    "sha256": "055d2c4b1b27617784f91944af959c468435eaa61fc9c02d47ab6e786a968d2e",
+    "adaptado": false
+  },
+  {
+    "archivo": "galeria/xmuart-2026-12-13/06-kernel-atag-radare2.txt",
+    "fuente": "06-kernel-atag-radare2.txt",
+    "sha256_fuente": "7cc2cfabfece8ce17a74b6a9aba52e3c0ff8d8fdd372a4efc879984abba93b81",
+    "sha256": "7cc2cfabfece8ce17a74b6a9aba52e3c0ff8d8fdd372a4efc879984abba93b81",
+    "adaptado": false
+  },
+  {
+    "archivo": "galeria/xmuart-2026-12-13/anotadas/ghidra-02-xmuart-valor-defecto-anotada.png",
+    "fuente": "ghidra-02-xmuart-valor-defecto-anotada.png",
+    "sha256_fuente": "2a1d4f3b7109fffdda99c526232cb7b1d1f1eb8deda53f9ffc6619331ab0a294",
+    "sha256": "2a1d4f3b7109fffdda99c526232cb7b1d1f1eb8deda53f9ffc6619331ab0a294",
+    "adaptado": false
+  },
+  {
+    "archivo": "galeria/xmuart-2026-12-13/anotadas/ghidra-02-xmuart-valor-defecto-anotada.svg",
+    "fuente": "ghidra-02-xmuart-valor-defecto-anotada.svg",
+    "sha256_fuente": "0b59ff3312707642e4fe8703a5a91f731d9398be666239ddb05fc6aec34e91c9",
+    "sha256": "0b59ff3312707642e4fe8703a5a91f731d9398be666239ddb05fc6aec34e91c9",
+    "adaptado": false
+  },
+  {
+    "archivo": "galeria/xmuart-2026-12-13/anotadas/ghidra-03-kernel-console-null-anotada.png",
+    "fuente": "ghidra-03-kernel-console-null-anotada.png",
+    "sha256_fuente": "21bef61cb5e8ec72a73322dfe8d4a1d3201ba936468572c3559f759eecf6d816",
+    "sha256": "21bef61cb5e8ec72a73322dfe8d4a1d3201ba936468572c3559f759eecf6d816",
+    "adaptado": false
+  },
+  {
+    "archivo": "galeria/xmuart-2026-12-13/anotadas/ghidra-03-kernel-console-null-anotada.svg",
+    "fuente": "ghidra-03-kernel-console-null-anotada.svg",
+    "sha256_fuente": "43e0419362101c29a3df08fc1133963fc320b4b01ad2bd3ca141b18bf4f7e881",
+    "sha256": "43e0419362101c29a3df08fc1133963fc320b4b01ad2bd3ca141b18bf4f7e881",
+    "adaptado": false
+  },
+  {
+    "archivo": "galeria/xmuart-2026-12-13/capturas-ghidra.json",
+    "fuente": "capturas-ghidra.json",
+    "sha256_fuente": "ef504fe41027095a9baa66b9aa8c1d71ed43b49825d7851eb5c501f6f4aae77e",
+    "sha256": "ef504fe41027095a9baa66b9aa8c1d71ed43b49825d7851eb5c501f6f4aae77e",
+    "adaptado": false
+  },
+  {
+    "archivo": "galeria/xmuart-2026-12-13/comandos-ghidra.json",
+    "fuente": "comandos-ghidra.json",
+    "sha256_fuente": "fa21890c0c417304a0dce8eced9aff0f28f4f8902b060a29acdde785eec40b08",
+    "sha256": "a7e773354d34fa5a7e058f92149c3a38a0a8edb88753e438c7787e5620302641",
+    "adaptado": true
+  },
+  {
+    "archivo": "galeria/xmuart-2026-12-13/comandos-radare2.json",
+    "fuente": "comandos-radare2.json",
+    "sha256_fuente": "2619ab236b7683e9034c1d96be365ffbc8aa93680e5efd6b06ed4aa53985373a",
+    "sha256": "ac12718e1c7f902843e3077bcefd81da8f1882f920edd7cff5a604e44eed11c5",
+    "adaptado": true
+  },
+  {
+    "archivo": "galeria/xmuart-2026-12-13/ghidra-01-setenv-comprobacion.jpg",
+    "fuente": "ghidra-01-setenv-comprobacion.jpg",
+    "sha256_fuente": "6682153fb357ccae6da560596444531a846c0dd12bd01eb7c2e815fc7cc76b35",
+    "sha256": "6682153fb357ccae6da560596444531a846c0dd12bd01eb7c2e815fc7cc76b35",
+    "adaptado": false
+  },
+  {
+    "archivo": "galeria/xmuart-2026-12-13/ghidra-01-setenv-comprobacion.png",
+    "fuente": "ghidra-01-setenv-comprobacion.png",
+    "sha256_fuente": "6682153fb357ccae6da560596444531a846c0dd12bd01eb7c2e815fc7cc76b35",
+    "sha256": "6682153fb357ccae6da560596444531a846c0dd12bd01eb7c2e815fc7cc76b35",
+    "adaptado": false
+  },
+  {
+    "archivo": "galeria/xmuart-2026-12-13/ghidra-02-xmuart-valor-defecto.jpg",
+    "fuente": "ghidra-02-xmuart-valor-defecto.jpg",
+    "sha256_fuente": "985c6b286e64d045df7629561c0ed7a74b552a4f384602e13f064b1a8d10a1e8",
+    "sha256": "985c6b286e64d045df7629561c0ed7a74b552a4f384602e13f064b1a8d10a1e8",
+    "adaptado": false
+  },
+  {
+    "archivo": "galeria/xmuart-2026-12-13/ghidra-02-xmuart-valor-defecto.png",
+    "fuente": "ghidra-02-xmuart-valor-defecto.png",
+    "sha256_fuente": "985c6b286e64d045df7629561c0ed7a74b552a4f384602e13f064b1a8d10a1e8",
+    "sha256": "985c6b286e64d045df7629561c0ed7a74b552a4f384602e13f064b1a8d10a1e8",
+    "adaptado": false
+  },
+  {
+    "archivo": "galeria/xmuart-2026-12-13/ghidra-03-kernel-console-null.jpg",
+    "fuente": "ghidra-03-kernel-console-null.jpg",
+    "sha256_fuente": "e2049c8e4d15429a8c2482506cbce29091b78ad75063d8fe0a2bb91471948756",
+    "sha256": "e2049c8e4d15429a8c2482506cbce29091b78ad75063d8fe0a2bb91471948756",
+    "adaptado": false
+  },
+  {
+    "archivo": "galeria/xmuart-2026-12-13/ghidra-03-kernel-console-null.png",
+    "fuente": "ghidra-03-kernel-console-null.png",
+    "sha256_fuente": "e2049c8e4d15429a8c2482506cbce29091b78ad75063d8fe0a2bb91471948756",
+    "sha256": "e2049c8e4d15429a8c2482506cbce29091b78ad75063d8fe0a2bb91471948756",
+    "adaptado": false
+  },
+  {
+    "archivo": "galeria/xmuart-2026-12-13/ghidra-04-kernel-atag.jpg",
+    "fuente": "ghidra-04-kernel-atag.jpg",
+    "sha256_fuente": "65667a8ef85daa2b44d9899cbd0dc55111f6807fd27472f36b23f5d794062b2c",
+    "sha256": "65667a8ef85daa2b44d9899cbd0dc55111f6807fd27472f36b23f5d794062b2c",
+    "adaptado": false
+  },
+  {
+    "archivo": "galeria/xmuart-2026-12-13/ghidra-04-kernel-atag.png",
+    "fuente": "ghidra-04-kernel-atag.png",
+    "sha256_fuente": "65667a8ef85daa2b44d9899cbd0dc55111f6807fd27472f36b23f5d794062b2c",
+    "sha256": "65667a8ef85daa2b44d9899cbd0dc55111f6807fd27472f36b23f5d794062b2c",
+    "adaptado": false
+  },
+  {
+    "archivo": "galeria/xmuart-2026-12-13/historico-2026-11-06.txt",
+    "fuente": "historico-2026-11-06.txt",
+    "sha256_fuente": "d5b61e0a5017f3643b68731f539bfa7754b741f14c80bd0767468ff1a372440c",
+    "sha256": "d5b61e0a5017f3643b68731f539bfa7754b741f14c80bd0767468ff1a372440c",
+    "adaptado": false
+  },
+  {
+    "archivo": "galeria/xmuart-2026-12-13/procedencia.json",
+    "fuente": "procedencia.json",
+    "sha256_fuente": "c139fded75eaec7387e3a87f7d9004915c583c12dd1e546d48004e293f9623be",
+    "sha256": "c139fded75eaec7387e3a87f7d9004915c583c12dd1e546d48004e293f9623be",
+    "adaptado": false
+  },
+  {
+    "archivo": "originales/diagramas/lab-02-firmware.drawio.png",
+    "fuente": "lab-02-firmware.drawio.png",
+    "sha256_fuente": "4471067a72659efcf696c8cfd65c76f1aea7b135d4a01952869a21d9fb672327",
+    "sha256": "4471067a72659efcf696c8cfd65c76f1aea7b135d4a01952869a21d9fb672327",
+    "adaptado": false
+  },
+  {
+    "archivo": "originales/diagramas/lab-03-comunicaciones.drawio.png",
+    "fuente": "lab-03-comunicaciones.drawio.png",
+    "sha256_fuente": "4ac79281d68c1d0f191d9d9c4e2b78658716d7d5a7bc485b9c58cfe4309d7b83",
+    "sha256": "4ac79281d68c1d0f191d9d9c4e2b78658716d7d5a7bc485b9c58cfe4309d7b83",
+    "adaptado": false
+  },
+  {
+    "archivo": "originales/diagramas/laboratorios-tmic.drawio",
+    "fuente": "laboratorios-tmic.drawio",
+    "sha256_fuente": "7880ec5126216643bc07661cbf94d75effe75947253a309c69c3f1a076c84e3d",
+    "sha256": "7880ec5126216643bc07661cbf94d75effe75947253a309c69c3f1a076c84e3d",
+    "adaptado": false
+  },
+  {
+    "archivo": "scripts/ghidra-xmuart/PrepareXmuart.java",
+    "fuente": "PrepareXmuart.java",
+    "sha256_fuente": "e86b1d22ab9de86d7e134986454c9abb56f017ab5b32714fb89511a32c53dc2d",
+    "sha256": "e86b1d22ab9de86d7e134986454c9abb56f017ab5b32714fb89511a32c53dc2d",
+    "adaptado": false
+  },
+  {
+    "archivo": "scripts/ghidra-xmuart/build_ghidra.py",
+    "fuente": "build_ghidra.py",
+    "sha256_fuente": "208cc87bc17f6523a5938e090ad464a0056485b301aad8a0ec0646cd2ddd6860",
+    "sha256": "5398271a6fb003c29b170b7d46f708626c4a69f123796f49eebb0c52393b7d7b",
+    "adaptado": true
   }
 ]

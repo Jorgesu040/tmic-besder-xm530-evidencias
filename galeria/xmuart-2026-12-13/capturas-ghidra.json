@@ -1,0 +1,76 @@
+{
+  "captures": [
+    {
+      "file": "ghidra-01-setenv-comprobacion.jpg",
+      "description": "Comparaciones xmauto/xmuart y argumento adicional; argv[3] es el valor",
+      "address": "0x0800a934",
+      "window": {
+        "app": "process:C:\\Program Files\\Microsoft\\jdk-21.0.13.103-hotspot\\bin\\java.exe",
+        "id": 660388,
+        "title": "CodeBrowser: Xmuart-v3:/boot.bin"
+      },
+      "createdAt": "2026-12-13T02:33:56.861Z",
+      "width": 1463,
+      "height": 874,
+      "sha256": "6682153fb357ccae6da560596444531a846c0dd12bd01eb7c2e815fc7cc76b35",
+      "pointerOutsideCode": true,
+      "source": "Captura directa de sky.get_window_state; sin edicion ni composicion",
+      "legacy_filename": "ghidra-01-setenv-comprobacion.png",
+      "mimeType": "image/jpeg"
+    },
+    {
+      "file": "ghidra-02-xmuart-valor-defecto.jpg",
+      "description": "Lectura de xmuart: ausente implica 1; escritura en tag+9",
+      "address": "0x08000ee0",
+      "window": {
+        "app": "process:C:\\Program Files\\Microsoft\\jdk-21.0.13.103-hotspot\\bin\\java.exe",
+        "id": 660388,
+        "title": "CodeBrowser: Xmuart-v3:/boot.bin"
+      },
+      "createdAt": "2026-12-13T02:37:05.440Z",
+      "width": 1463,
+      "height": 874,
+      "sha256": "985c6b286e64d045df7629561c0ed7a74b552a4f384602e13f064b1a8d10a1e8",
+      "pointerOutsideCode": true,
+      "source": "Captura directa de sky.get_window_state; sin edicion ni composicion",
+      "legacy_filename": "ghidra-02-xmuart-valor-defecto.png",
+      "mimeType": "image/jpeg"
+    },
+    {
+      "file": "ghidra-03-kernel-console-null.jpg",
+      "description": "El indicador vale 1: carga los cuatro bytes de null y selecciona esa consola",
+      "address": "0xc03e8408",
+      "window": {
+        "app": "process:C:\\Program Files\\Microsoft\\jdk-21.0.13.103-hotspot\\bin\\java.exe",
+        "id": 5833024,
+        "title": "CodeBrowser(2): Xmuart-v3:/kernel-arm-descomprimido.bin"
+      },
+      "createdAt": "2026-12-13T02:39:22.061Z",
+      "width": 1463,
+      "height": 874,
+      "sha256": "e2049c8e4d15429a8c2482506cbce29091b78ad75063d8fe0a2bb91471948756",
+      "pointerOutsideCode": true,
+      "source": "Captura directa de sky.get_window_state; sin edicion ni composicion",
+      "legacy_filename": "ghidra-03-kernel-console-null.png",
+      "mimeType": "image/jpeg"
+    },
+    {
+      "file": "ghidra-04-kernel-atag.jpg",
+      "description": "El parser copia tag+9 en uart_silent_flag",
+      "address": "0xc03e4fc4",
+      "window": {
+        "app": "process:C:\\Program Files\\Microsoft\\jdk-21.0.13.103-hotspot\\bin\\java.exe",
+        "id": 5833024,
+        "title": "CodeBrowser(2): Xmuart-v3:/kernel-arm-descomprimido.bin"
+      },
+      "createdAt": "2026-12-13T02:40:03.513Z",
+      "width": 1463,
+      "height": 874,
+      "sha256": "65667a8ef85daa2b44d9899cbd0dc55111f6807fd27472f36b23f5d794062b2c",
+      "pointerOutsideCode": true,
+      "source": "Captura directa de sky.get_window_state; sin edicion ni composicion",
+      "legacy_filename": "ghidra-04-kernel-atag.png",
+      "mimeType": "image/jpeg"
+    }
+  ]
+}

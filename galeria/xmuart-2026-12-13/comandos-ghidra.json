@@ -1,0 +1,54 @@
+{
+  "project": "<directorio-proyecto-ghidra>/Xmuart-v3.gpr",
+  "scope": "Funciones acotadas; sin analisis global",
+  "steps": [
+    {
+      "argv": [
+        "analyzeHeadless",
+        "<directorio-proyecto-ghidra>",
+        "Xmuart-v3",
+        "-import",
+        "<firmware-particiones>/boot.bin",
+        "-loader",
+        "BinaryLoader",
+        "-processor",
+        "ARM:LE:32:v7",
+        "-cspec",
+        "default",
+        "-loader-baseAddr",
+        "0x08000000",
+        "-noanalysis",
+        "-scriptPath",
+        "scripts/ghidra-xmuart",
+        "-postScript",
+        "PrepareXmuart.java"
+      ],
+      "returncode": 0,
+      "log": "boot-ghidra-import.log"
+    },
+    {
+      "argv": [
+        "analyzeHeadless",
+        "<directorio-proyecto-ghidra>",
+        "Xmuart-v3",
+        "-import",
+        "<directorio-proyecto-ghidra>/inputs/kernel-arm-descomprimido.bin",
+        "-loader",
+        "BinaryLoader",
+        "-processor",
+        "ARM:LE:32:v7",
+        "-cspec",
+        "default",
+        "-loader-baseAddr",
+        "0xc0008000",
+        "-noanalysis",
+        "-scriptPath",
+        "scripts/ghidra-xmuart",
+        "-postScript",
+        "PrepareXmuart.java"
+      ],
+      "returncode": 0,
+      "log": "kernel-arm-descomprimido-ghidra-import.log"
+    }
+  ]
+}

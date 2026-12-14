@@ -1,0 +1,64 @@
+{
+  "documented_on": "2026-12-13",
+  "historical_analysis_date": "2026-11-06",
+  "original": {
+    "path": "C:\\Users\\jorge\\Documents\\LaboratorioCamara\\2026-10-31-uart\\flash-original-8MiB.bin",
+    "size": 8388608,
+    "sha256": "4f48c7c63ba24bf346bc80a9c123f729c98f2360945da2cea35c487140367290"
+  },
+  "boot": {
+    "path": "C:\\Users\\jorge\\Documents\\LaboratorioCamara\\2026-10-31-uart\\analisis-superficial\\boot.bin",
+    "size": 262144,
+    "sha256": "2c3c66a86f7fa346c552361254b88fee2af142efdfd098b2e7e9c5715172f943",
+    "equals_original_prefix": true,
+    "load_base": "0x08000000"
+  },
+  "kernel": {
+    "path": "C:\\Users\\jorge\\Documents\\LaboratorioCamara\\2026-10-31-uart\\analisis-superficial\\kernel.bin",
+    "size": 1572864,
+    "sha256": "89c12ba95f2168f400e119a599a2d033c015a6e67820267ad7651f3351254fe3",
+    "compression": "LZMA",
+    "compressed_stream_offset": "0x3d2c",
+    "decompressed_path": "C:\\Users\\jorge\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{0301d27a-5fbc-4785-b27d-71fc2834b7c9}\\Temp\\tmic-xmuart-20261213-geui2ww6\\kernel-arm-descomprimido.bin",
+    "decompressed_size": 4327200,
+    "decompressed_sha256": "ca25d85fa517384a92e9d60b56e0c36e6cec32900585e97dbdd2f6fb50620892",
+    "load_base": "0xc0008000",
+    "decompressed_wsl_path": "/tmp/tmic-xmuart-20261213-kid3yg3j/kernel-arm-descomprimido.bin"
+  },
+  "regions": [
+    {
+      "source": "boot",
+      "offset": "0x1f218",
+      "meaning": "cadena xmuart"
+    },
+    {
+      "source": "boot",
+      "offset": "0xee0",
+      "end_exclusive": "0xf14",
+      "meaning": "leer xmuart y usar 1 cuando falta"
+    },
+    {
+      "source": "boot",
+      "offset": "0xa934",
+      "end_exclusive": "0xa978",
+      "meaning": "guardas de setenv para xmauto y xmuart"
+    },
+    {
+      "source": "boot",
+      "offset": "0x2227c",
+      "meaning": "cadena de comprobacion del argumento adicional"
+    },
+    {
+      "source": "kernel-decompressed",
+      "offset": "0x3dcfc4",
+      "end_exclusive": "0x3dd024",
+      "meaning": "parser ATAG lee byte +9"
+    },
+    {
+      "source": "kernel-decompressed",
+      "offset": "0x3e0408",
+      "end_exclusive": "0x3e0464",
+      "meaning": "console_setup compara flag con 1 y selecciona null"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+RADARE2 / ARM 32-bit little-endian / lectura offline
+Archivo: kernel-arm-descomprimido.bin / base 0xc0008000
+Extraccion: 2026-12-13. Comentarios y nombres str.* anadidos al analisis.
+
+0xc03e8408      0dc0a0e1       mov ip, sp
+0xc03e840c      30d82de9       push {r4, r5, fp, ip, lr, pc}
+0xc03e8410      04b04ce2       sub fp, ip, 4
+0xc03e8414      18d04de2       sub sp, sp, 0x18
+0xc03e8418      d83908e3       movw r3, 0x89d8
+0xc03e841c      42304ce3       movt r3, 0xc042
+0xc03e8420      0040a0e1       mov r4, r0
+0xc03e8424      0150d3e5       ldrb r5, [r3, 1]
+0xc03e8428      010055e3       cmp r5, 1                               ; 1
+0xc03e842c      0c00001a       bne 0xc03e8464
+0xc03e8430      7c3306e3       movw r3, 0x637c
+0xc03e8434      39304ce3       movt r3, 0xc039
+0xc03e8438      030093e8       ldm r3, {r0, r1}
+0xc03e843c      24104be5       strb r1, [fp, -0x24]                    ; 36
+0xc03e8440      0010a0e3       mov r1, 0
+0xc03e8444      28000be5       str r0, [fp, -0x28]                     ; 40
+0xc03e8448      0120a0e1       mov r2, r1
+0xc03e844c      28004be2       sub r0, fp, 0x28
+0xc03e8450      5cd6f0eb       bl 0xc001ddc8
+0xc03e8454      c03109e3       movw r3, 0x91c0
+0xc03e8458      42304ce3       movt r3, 0xc042
+0xc03e845c      085583e5       str r5, [r3, 0x508]
+0xc03e8460      300000ea       b 0xc03e8528

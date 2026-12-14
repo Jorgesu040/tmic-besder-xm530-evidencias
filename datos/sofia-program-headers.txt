@@ -1,0 +1,27 @@
+
+Elf file type is EXEC (Executable file)
+Entry point 0x164c8
+There are 8 program headers, starting at offset 52
+
+Program Headers:
+  Type           Offset   VirtAddr   PhysAddr   FileSiz MemSiz  Flg Align
+  EXIDX          0x4a7368 0x004af368 0x004af368 0x0b338 0x0b338 R   0x4
+  PHDR           0x000034 0x00008034 0x00008034 0x00100 0x00100 R E 0x4
+  INTERP         0x000134 0x00008134 0x00008134 0x00014 0x00014 R   0x1
+      [Requesting program interpreter: /lib/ld-uClibc.so.0]
+  LOAD           0x000000 0x00008000 0x00008000 0x4b26a4 0x4b26a4 R E 0x8000
+  LOAD           0x4b26a4 0x004c26a4 0x004c26a4 0x2cb2c 0xad23c RW  0x8000
+  DYNAMIC        0x4b3e04 0x004c3e04 0x004c3e04 0x00128 0x00128 RW  0x4
+  TLS            0x4b26a4 0x004c26a4 0x004c26a4 0x00000 0x00040 R   0x4
+  GNU_STACK      0x000000 0x00000000 0x00000000 0x00000 0x00000 RW  0x10
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     .ARM.exidx 
+   01     
+   02     .interp 
+   03     .interp .hash .dynsym .dynstr .gnu.version .gnu.version_r .rel.dyn .rel.plt .init .plt .text .fini .rodata .ARM.extab .ARM.exidx .eh_frame 
+   04     .init_array .fini_array .jcr .data.rel.ro .dynamic .got .data .bss 
+   05     .dynamic 
+   06     .tbss 
+   07     

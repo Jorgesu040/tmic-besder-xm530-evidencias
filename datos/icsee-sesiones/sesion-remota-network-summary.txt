@@ -1,0 +1,56 @@
+== B FINAL · resumen ==
+== capinfos ==
+File name:           <capturas-locales-no-publicadas>/final_exit/B/movil_tun.pcap
+Number of packets:   19729
+
+File name:           <capturas-locales-no-publicadas>/final_exit/B/movil_any.pcap
+Number of packets:   49498
+
+File name:           <capturas-locales-no-publicadas>/final_exit/B/camara.pcap
+Number of packets:   23049
+== tun .100 ==
+0
+== tun tcp top ==
+   6469 6611
+   3185 52246
+   2070 443
+   1768 51518
+    926 43474
+    728 54882
+    196 8386
+    186 6510
+    167 47676
+    153 6503
+== tun udp top ==
+    560 34569
+    106 53
+     30 35342
+     21 42282
+     21 39289
+     21 29900
+     20 8765
+     11 45392
+     10 34278
+      9 7999
+== outer WG ==
+10.0.2.15:56468            <-> 192.168.1.64:51820            7785 8.515 kB    10226 1.732 kB    18011 10 MB         3,425280000      1113,6987
+== camera tcp ==
+================================================================================
+TCP Conversations
+Filter:<No Filter>
+                                                           |       <-      | |       ->      | |     Total     |    Relative    |   Duration   |
+                                                           | Frames  Bytes | | Frames  Bytes | | Frames  Bytes |      Start     |              |
+192.168.137.100:43069      <-> access-rps.secu100.net[<relay-1>]:6611           5411 292 kB       5228 3.186 kB    10639 3.479 kB    134,383874000       254,3612
+192.168.137.100:51050      <-> access-rps.secu100.net[<relay-4>]:6611           2946 159 kB       2750 1.966 kB     5696 2.125 kB    399,580849000       135,4524
+192.168.137.100:55239      <-> access-rps.secu100.net[<relay-5>]:6611           1575 85 kB        1481 918 kB       3056 1.003 kB    603,440281000        71,8723
+192.168.137.100:55255      <-> access-rps.secu100.net[<relay-5>]:6611           1468 79 kB        1392 899 kB       2860 979 kB     1033,547943000        72,7482
+192.168.137.100:42453      <-> access-rps.secu100.net[<relay-6>]:6611             164 32 kB         163 27 kB         327 60 kB        26,652512000       737,4888
+== camera udp ==
+================================================================================
+UDP Conversations
+Filter:<No Filter>
+                                                           |       <-      | |       ->      | |     Total     |    Relative    |   Duration   |
+                                                           | Frames  Bytes | | Frames  Bytes | | Frames  Bytes |      Start     |              |
+192.168.137.100:37033      <-> <ip-cloud-redactada>:8765               37 2.294 bytes      37 2.775 bytes      74 5.069 bytes     1,064699000      1079,8144
+192.168.137.100:51685      <-> <ip-cloud-redactada>:30000                 0 0 bytes         6 684 bytes       6 684 bytes   138,531759000       899,9304
+================================================================================

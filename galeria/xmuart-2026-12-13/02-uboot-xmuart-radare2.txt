@@ -1,0 +1,17 @@
+RADARE2 / ARM 32-bit little-endian / lectura offline
+Archivo: boot.bin / base 0x08000000
+Extraccion: 2026-12-13. Comentarios y nombres str.* anadidos al analisis.
+
+0x08000ee0      20019fe5       ldr r0, str.xmuart                      ; [0x8001008:4]=0x801f218 str.xmuart
+0x08000ee4      1a2800eb       bl 0x800af54
+0x08000ee8      10519fe5       ldr r5, [0x08001000]                    ; [0x8001000:4]=0x8025960
+0x08000eec      000050e3       cmp r0, 0
+0x08000ef0      00309505       ldreq r3, [r5]
+0x08000ef4      0120a003       moveq r2, 1
+0x08000ef8      0920c305       strbeq r2, [r3, 9]
+0x08000efc      0400000a       beq 0x8000f14
+0x08000f00      0010a0e3       mov r1, 0
+0x08000f04      0a20a0e3       mov r2, 0xa
+0x08000f08      005095e5       ldr r5, [r5]
+0x08000f0c      9a5f00eb       bl 0x8018d7c
+0x08000f10      0900c5e5       strb r0, [r5, 9]

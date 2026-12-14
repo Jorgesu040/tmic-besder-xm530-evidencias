@@ -1,0 +1,45 @@
+== A FINAL · resumen ==
+== capinfos ==
+File name:           <capturas-locales-no-publicadas>/final_exit/A/movil_any.pcap
+Number of packets:   39308
+
+File name:           <capturas-locales-no-publicadas>/final_exit/A/camara.pcap
+Number of packets:   16106
+== movil .100 paquetes ==
+0
+== movil .100 protocolos ==
+== movil udp conv ==
+================================================================================
+UDP Conversations
+Filter:<No Filter>
+                                                           |       <-      | |       ->      | |     Total     |    Relative    |   Duration   |
+                                                           | Frames  Bytes | | Frames  Bytes | | Frames  Bytes |      Start     |              |
+10.0.2.15:44710            <-> <ip-cloud-redactada>:443               24 11 kB          18 13 kB          42 24 kB       589,431786000         0,1472
+10.0.2.15:41391            <-> <ip-cloud-redactada>:8765                2 212 bytes       2 104 bytes       4 316 bytes    62,825161000         0,0851
+10.0.2.15:43294            <-> <ip-cloud-redactada>:8765                2 144 bytes       2 104 bytes       4 248 bytes    62,987068000         0,0646
+10.0.2.15:43294            <-> <ip-cloud-redactada>:8765               2 144 bytes       2 104 bytes       4 248 bytes    62,995702000         0,0634
+10.0.2.15:43294            <-> <ip-cloud-redactada>:8765                2 144 bytes       2 104 bytes       4 248 bytes    62,998669000         0,0604
+10.0.2.15:42856            <-> <ip-cloud-redactada>:8765                  2 232 bytes       2 104 bytes       4 336 bytes   194,222296000         0,0566
+10.0.2.15:36926            <-> <ip-cloud-redactada>:8765                  2 144 bytes       2 104 bytes       4 248 bytes   194,372755000         0,0615
+10.0.2.15:36926            <-> <ip-cloud-redactada>:8765               2 144 bytes       2 104 bytes       4 248 bytes   194,377600000         0,1674
+10.0.2.15:36926            <-> <ip-cloud-redactada>:8765                  2 144 bytes       2 104 bytes       4 248 bytes   194,378323000         0,0560
+== camera udp ==
+================================================================================
+UDP Conversations
+Filter:<No Filter>
+                                                           |       <-      | |       ->      | |     Total     |    Relative    |   Duration   |
+                                                           | Frames  Bytes | | Frames  Bytes | | Frames  Bytes |      Start     |              |
+192.168.137.100:37033      <-> <ip-cloud-redactada>:8765               21 1.302 bytes      22 1.650 bytes      43 2.952 bytes    17,263983000       638,2072
+192.168.137.100:51685      <-> <ip-cloud-redactada>:30000                 0 0 bytes         4 456 bytes       4 456 bytes     0,000000000       540,2500
+================================================================================
+== camera tcp ==
+================================================================================
+TCP Conversations
+Filter:<No Filter>
+                                                           |       <-      | |       ->      | |     Total     |    Relative    |   Duration   |
+                                                           | Frames  Bytes | | Frames  Bytes | | Frames  Bytes |      Start     |              |
+192.168.137.100:43157      <-> access-rps.secu100.net[<relay-1>]:6611           1999 108 kB       1967 950 kB       3966 1.058 kB    610,309320000        72,8945
+192.168.137.100:40787      <-> access-rps.secu100.net[<relay-2>]:6611           1817 98 kB        1792 792 kB       3609 890 kB      385,470488000        61,2923
+192.168.137.100:40793      <-> access-rps.secu100.net[<relay-2>]:6611           1573 85 kB        1553 730 kB       3126 816 kB      499,303916000        57,6223
+192.168.137.100:41116      <-> access-rps.secu100.net[<relay-3>]:6611           1298 70 kB        1281 579 kB       2579 649 kB      561,034942000        45,0158
+192.168.137.100:41111      <-> access-rps.secu100.net[<relay-3>]:6611           1132 61 kB        1116 555 kB       2248 617 kB      450,851659000        43,6465

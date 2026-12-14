@@ -1,0 +1,435 @@
+TMIC · Extractos del analisis original de 2026-11-06
+
+Recuperados el 2026-12-13 del chat «Categorizacion Camara».
+Thread: 01a1827c-eef8-74e0-9eee-50670af414e7
+Turn: 01a1b1cf-886a-7832-9b28-e2fd0d3d3460
+Los bloques siguientes son salidas originales de herramientas; no son una nueva ejecucion en la camara.
+Se conservan los caracteres de la captura, incluidos los defectos de codificacion.
+
+=== U-Boot: construccion de ATAG y valor por defecto · item 24 · exec-143b2ea6-f7bc-4fef-9b61-1675dc865de7 ===
+000e80 e3520000 
+000e84 0a00000e B 000ec4
+000e88 e59f3174 LDR r3 -> @001004 54410009 
+000e8c e1a00006 
+000e90 e5853018 
+000e94 eb005c34 BL 017f6c
+000e98 e1a01006 
+000e9c e280000d 
+000ea0 e1a03120 
+000ea4 e5940000 
+000ea8 e5853014 
+000eac e2800008 
+000eb0 eb005bee BL 017e70
+000eb4 e5943000 
+000eb8 e5932000 
+000ebc e0833102 
+000ec0 e5843000 
+000ec4 e5940000 
+000ec8 e3a02054 
+000ecc e1a03009 
+000ed0 e3a01000 
+000ed4 e2800008 
+000ed8 e5933000 
+000edc eb005c85 BL 0180f8
+000ee0 e59f0120 LDR r0 -> @001008 0801f218 b'xmuart'
+000ee4 eb00281a BL 00af54
+000ee8 e59f5110 LDR r5 -> @001000 08025960 
+000eec e3500000 
+000ef0 05953000 
+000ef4 03a02001 
+000ef8 05c32009 
+000efc 0a000004 B 000f14
+000f00 e3a01000 
+000f04 e3a0200a 
+000f08 e5955000 
+000f0c eb005f9a BL 018d7c
+000f10 e5c50009 
+000f14 e59f00f0 LDR r0 -> @00100c 0801f21f b'xmauto'
+000f18 eb00280d BL 00af54
+000f1c e3500000 
+000f20 05943000 
+000f24 03a02001 
+000f28 05c32008 
+000f2c 0a000004 B 000f44
+000f30 e3a01000 
+000f34 e3a0200a 
+000f38 e5945000 
+000f3c eb005f8e BL 018d7c
+000f40 e5c50008 
+000f44 e59f00c4 LDR r0 -> @001010 0801f235 b'ID'
+000f48 eb002801 BL 00af54
+000f4c e2501000 
+000f50 e5940000 
+000f54 059f10b8 LDR r1 -> @001014 0801f226 b'NULL'
+000f58 e280001c 
+000f5c eb005bc3 BL 017e70
+000f60 e59f00b0 LDR r0 -> @001018 0801f22b b'ethaddr'
+000f64 eb0027fa BL 00af54
+000f68 e2501000 
+000f6c e5940000 
+000f70 059f109c LDR r1 -> @001014 0801f226 b'NULL'
+000f74 e280000a 
+000f78 eb005bbc BL 017e70
+000f7c e59f0098 LDR r0 -> @00101c 0801f233 b'HWID'
+000f80 eb0027f3 BL 00af54
+000f84 e2501000 
+000f88 e5940000 
+000f8c 059f1080 LDR r1 -> @001014 0801f226 b'NULL'
+000f90 e280003c 
+000f94 eb005bb5 BL 017e70
+000f98 e5943000 
+000f9c e59f207c LDR r2 -> @001020 54410010 
+000fa0 e3a01017 
+000fa4 e59f0054 LDR r0 -> @001000 08025960 
+000fa8 e8830006 
+000fac e283306c 
+000fb0 e59f106c LDR r1 -> @001024 54410002 
+000fb4 e5992000 
+000fb8 e503100c 
+000fbc e3a01004 
+000fc0 e5031010 
+000fc4 e5921018 
+000fc8 e5031004 
+000fcc e592201c 
+000fd0 e5032008 
+000fd4 e5843000 
+000fd8 ebffff90 BL 000e20
+000fdc e3a02000 
+000fe0 e1a03009 
+000fe4 e5933000 
+000fe8 e5943000 
+000fec e5832004 
+000ff0 e5832000 
+000ff4 e8bd8070 
+000ff8 0801f20f 
+000ffc 54410001 
+001000 08025960 
+001004 54410009 
+001008 0801f218 
+00100c 0801f21f 
+001010 0801f235 
+001014 0801f226 
+001018 0801f22b 
+00101c 0801f233 
+001020 54410010 
+001024 54410002 
+001028 e92d40f8 
+00102c e21050c0 
+01fedd .callbacks:callbacks,.flags:flags,baudrate:baudrate,bootfile:bootfile,loadaddr:loadaddr,stdin:console,stdout:console,stderr:console,
+0203ce print console devices and information
+02041a     - echo args to console; \c suppresses newline
+
+
+=== U-Boot: referencias a cadenas · item 31 · exec-5de65a62-63ff-4c56-b16a-029d58c76c9d ===
+xmuart ['0x1f218']
+xmauto ['0x1f21f']
+Auto login []
+not allowed []
+env import ['0x24cb6']
+setenv ['0x222c7', '0x223e9']
+xmuart references ['0x1008', '0xaaf8']
+
+
+=== U-Boot: guardas de setenv · item 33 · exec-e5ba5370-a042-4ea5-9e5e-430ad980a47e ===
+00a960 e1a00005 
+00a964 e59f118c lit 0801f218 b'xmuart'
+00a968 eb00355b BL 0x17edc
+00a96c e3500000 
+00a970 0afffff4 B 0xa948
+00a974 ea00001b B 0xa9e8
+00a978 e3580003 
+00a97c da000023 B 0xaa10
+00a980 e594300c 
+00a984 e3530000 
+00a988 0a000020 B 0xaa10
+00a98c e58d301c 
+00a990 e28d3014 
+00a994 e58d3004 
+00a998 e3a04001 
+00a99c e59f3158 lit 08024e9c
+00a9a0 e58d5018 
+00a9a4 e58d4000 
+00a9a8 e58d3008 
+00a9ac e28d3028 
+00a9b0 e58d700c 
+00a9b4 e913000f 
+00a9b8 eb0030c0 BL 0x16cc0
+00a9bc e59d3014 
+00a9c0 e3530000 
+00a9c4 13a00000 
+00a9c8 1a000045 B 0xaae4
+00a9cc e59f312c lit 08057b44
+00a9d0 e1a01005 
+00a9d4 e59f0128 lit 08022281
+00a9d8 e5932000 
+00a9dc eb0002f6 BL 0xb5bc
+00a9e0 e1a00004 
+00a9e4 ea00003e B 0xaae4
+00a9e8 e59f2118 lit 08024d9c
+00a9ec e3580002 
+00a9f0 e5923000 
+00a9f4 e2833001 
+00a9f8 e5823000 
+00a9fc da000003 B 0xaa10
+00aa00 e5943008 
+00aa04 e3530000 
+00aa08 13a0a002 
+00aa0c 1a000006 B 0xaa2c
+00aa10 e1a00005 
+00aa14 e59f10e0 lit 08024e9c
+00aa18 e1a02007 
+00aa1c eb0031de BL 0x1719c
+00aa20 e16f0f10 
+00aa24 e1a002a0 
+00aa28 ea00002d B 0xaae4
+00aa2c e794010a 
+00aa30 e28aa001 
+00aa34 eb00354c BL 0x17f6c
+00aa38 e15a0008 
+00aa3c e2866001 
+00aa40 e0866000 
+00aa44 1afffff8 B 0xaa2c
+00aa48 e1a00006 
+00aa4c eb0004bd BL 0xbd48
+00aa50 e2508000 
+00aa54 1a000003 B 0xaa68
+00aa58 e59f00ac lit 080222ad
+00aa5c e1a01006 
+00aa60 eb0002d5 BL 0xb5bc
+00aa64 ea00001d B 0xaae0
+00aa68 e2841008 
+00aa6c e084410a 
+00aa70 e1a03008 
+00aa74 e3a0e020 
+00aa78 e491c004 
+00aa7c e4dc2001 
+00aa80 e1a00003 
+00aa84 e3520000 
+00aa88 e4c32001 
+00aa8c 1afffffa B 0xaa7c
+00aa90 e1510004 
+00aa94 e5c0e000 
+00aa98 1afffff6 B 0xaa78
+00aa9c e1530008 
+00aaa0 15432001 
+00aaa4 e28d3014 
+00aaa8 e58d3004 
+00aaac e59f3048 lit 08024e9c
+00aab0 e3a04001 
+00aab4 e58d5018 
+00aab8 e58d801c 
+00aabc e58d3008 
+00aac0 e28d3028 
+00aac4 e58d4000 
+00aac8 e58d700c 
+00aacc e913000f 
+00aad0 eb00307a BL 0x16cc0
+00aad4 e1a00008 
+00aad8 eb00040e BL 0xbb18
+00aadc eaffffb6 B 0xa9bc
+00aae0 e3a00001 
+00aae4 e28dd02c 
+00aae8 e8bd85f0 
+00aaec 08022246 
+00aaf0 0801f21f 
+00aaf4 0802227c 
+00aaf8 0801f218 
+00aafc 08024e9c 
+00ab00 08057b44 
+
+
+=== U-Boot: bytes de la constante · item 35 · exec-bab79663-0693-4e36-ac47-dfe256f7d30b ===
+00a90c 1afffff2
+00a910 e2488001
+00a914 e5f32001
+00a918 e3520000
+00a91c 0affffeb
+00a920 e3520066
+00a924 e3a07006
+00a928 0afffff9
+00a92c e3e00000
+00a930 ea00006b
+00a934 e1a00005
+00a938 e59f11b0
+00a93c eb003566
+00a940 e3500000
+00a944 1a000005
+00a948 e5940008
+00a94c e59f11a0
+00a950 eb003561
+00a954 e3500000
+00a958 0a000006
+00a95c ea00005f
+00a960 e1a00005
+00a964 e59f118c
+00a968 eb00355b
+00a96c e3500000
+00a970 0afffff4
+00a974 ea00001b
+0x22246 b'## Error: illegal character \'=\'in variable name "%s"\n'
+0x2227c b'nfsc'
+0x24cb6 b'env import [-d] [-t | -b | -c] addr [size] - import environment\nenv print [-a | name ...] - print environment\nenv run var [...] - run commands in an e'
+
+
+=== Kernel: console_setup · item 16 · exec-3c66b405-4c74-492b-8c6d-567f554d3102 ===
+uboot
+01edb7 bootargs=mem=35M console=ttyAMA0,115200 root=/dev/mtdblock2 rootfstype=cramfs mtdparts=xm_sfc:256K(boot),1536K(kernel),1280K(romfs),4544K(user),256K(custom),320K(mtd)
+01f20f bootargs
+02e39c bootargs=mem=63M console=ttyAMA0,115200 root=/dev/mtdblock2 rootfstype=cramfs mtdparts=xm_sfc:256K(boot),1536K(kernel),1280K(romfs),4544K(user),256K(custom),320K(mtd)
+0303ce bootargs=mem=64M console=ttyAMA0,115200 root=/dev/mtdblock2 rootfstype=cramfs mtdparts=xm_sfc:256K(boot),1536K(kernel),1280K(romfs),4544K(user),256K(custom),320K(mtd)
+linux
+3f9784 mem=128M console=ttyAMA0,115200 console=ttyMTD,blackbox
+3fb67a console=
+Linux console_setup entry
+0xc040367a 0xc03e8408 0
+3e0408 e1a0c00d
+3e040c e92dd830
+3e0410 e24cb004
+3e0414 e24dd018
+3e0418 e30839d8
+3e041c e34c3042
+3e0420 e1a04000
+3e0424 e5d35001
+3e0428 e3550001
+3e042c 1a00000c
+3e0430 e306337c
+3e0434 e34c3039
+3e0438 e8930003
+3e043c e54b1024
+3e0440 e3a01000
+3e0444 e50b0028
+3e0448 e1a02001
+3e044c e24b0028
+3e0450 ebf0d65c BL 015dc8
+3e0454 e30931c0
+3e0458 e34c3042
+3e045c e5835508
+3e0460 ea000030
+3e0464 e5d03000
+3e0468 e2433030
+3e046c e3530009
+3e0470 8a000009
+3e0474 e3063384
+3e0478 e3a0200f
+3e047c e34c3039
+3e0480 e8930003
+3e0484 e50b0028
+3e0488 e24b0024
+3e048c e54b1024
+3e0490 e1a01004
+3e0494 ebf8890b BL 2028c8
+3e0498 ea000003
+3e049c e24b0028
+3e04a0 e1a01004
+3e04a4 e3a02013
+3e04a8 ebf88906 BL 2028c8
+3e04ac e1a00004
+3e04b0 e3a0102c
+3e04b4 e3a04000
+3e04b8 e54b4015
+3e04bc ebf86cb7 BL 1fb7a0
+3e04c0 e24b1028
+3e04c4 e2505000
+3e04c8 15c54000
+3e04cc 12855001
+3e04d0 e1a04001
+3e04d4 e4d13001
+3e04d8 e3530000
+3e04dc e243c030
+3e04e0 0a000002
+3e04e4 e353002c
+3e04e8 135c0009
+3e04ec 8afffff7
+3e04f0 e3a01000
+3e04f4 e3a0200a
+
+
+=== Kernel: parser ATAG · item 20 · exec-a8041457-6121-4f93-8526-60f5434d175e ===
+3dcf90 e5931008 
+3dcf94 ebfffd3c branch 3dc48c
+3dcf98 e89da800 
+3dcf9c e1a0c00d 
+3dcfa0 e92dd800 
+3dcfa4 e24cb004 
+3dcfa8 e2801008 
+3dcfac e3010784 
+3dcfb0 e3a02b01 
+3dcfb4 e34c0040 
+3dcfb8 ebf89882 branch 2031c8
+3dcfbc e3a00000 
+3dcfc0 e89da800 
+3dcfc4 e1a0c00d 
+3dcfc8 e92dd830 
+3dcfcc e24cb004 
+3dcfd0 e30849d8 
+3dcfd4 e1a05000 
+3dcfd8 e34c4042 
+3dcfdc e3a01054 
+3dcfe0 e1a00004 
+3dcfe4 ebf8798d branch 1fb620
+3dcfe8 e5d52008 
+3dcfec e5d53009 
+3dcff0 e285100a 
+3dcff4 e2840002 
+3dcff8 e5c42000 
+3dcffc e5c43001 
+3dd000 ebf89627 branch 2028a4
+3dd004 e285101c 
+3dd008 e2840014 
+3dd00c ebf89624 branch 2028a4
+3dd010 e2840034 
+3dd014 e285103c 
+3dd018 ebf89621 branch 2028a4
+3dd01c e3a00000 
+3dd020 e89da830 
+3dd024 e1a0c00d 
+3dd028 e92dd800 
+3dd02c e24cb004 
+3dd030 e5903000 
+3dd034 e3530002 
+3dd038 9a00000d branch 3dd074
+3dd03c e5903008 
+3dd040 e3130001 
+3dd044 03043fb8 
+3dd048 034c3041 
+3dd04c 05932000 
+3dd050 03c22001 
+3dd054 05832000 
+3dd058 e30827a8 
+3dd05c e1d031b0 
+3dd060 e34c2042 
+3dd064 e1a01423 
+3dd068 e6ef3073 
+3dd06c e1833a01 
+3dd070 e5823000 
+3dd074 e3a00000 
+3dd078 e89da800 
+3dd07c e1a0c00d 
+ref 0x3dcfc4 0x3f2e00 0x54410010 0000000000000000f09001c010004154c44f3ec0090041549c4f3ec007004154584f3ec0
+uboot exact magic 0x1020 1ff2010835f2010826f201082bf2010833f201081000415402004154f8402de9c05010e20050e0131000001a017c10e2
+
+
+=== Prueba UART con cambio temporal de xmuart · item 60 · exec-6a8ec134-7fd1-4181-979a-630478b03650 ===
+bootargs=mem=64M console=ttyAMA0,115200 root=/dev/mtdblock2 rootfstype=cramfs mtdparts=xm_sfc:256K(boot),1536K(kernel),1280K(romfs),4544K(user),256K(custom),320K(mtd)
+bootcmd=sf probe 0;sf read 80007fc0 40000 180000;bootm 80007fc0
+## Error: "xmuart" not defined
+## Error: "xmuart" not defined
+La sintaxis directa no aplicó el valor
+xmuart=0
+Arranque de prueba con xmuart=0 en RAM y bootargs originales
+Starting kernel ...
+Uncompressing Linux... done, booting the kernel.
+Booting Linux on physical CPU 0x0
+Kernel command line: mem=64M console=ttyAMA0,115200 root=/dev/mtdblock2 rootfstype=cramfs mtdparts=xm_sfc:256K(boot),1536K(kernel),1280K(romfs),4544K(user),256K(custom),320K(mtd)
+uart:0: ttyAMA0 at MMIO 0x10030000 (irq = 32) is a PL011 rev1
+console [ttyAMA0] enabled
+jffs2: version 2.2. (NAND) Â© 2001-2006 Red Hat, Inc.
+ÿVFS: Mounted root (cramfs filesystem) readonly on device 31:2.
+(none) login: ouput high and delay 2000ms
+Sofia uses obsolete (PF_INET,SOCK_PACKET)
+Bytes recibidos durante el arranque de prueba: 19590
+Bytes tras Enter: 16
+(none) login: 
+
+
+
